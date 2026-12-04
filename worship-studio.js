@@ -111,7 +111,9 @@ const PRESET_PRAISE_SONGS = [
     "artist": "비컴퍼니 (호산나싱어즈) / Martin Nystrom • 정규 앨범 원곡",
     "category": "global",
     "videoUrl": "assets/as_the_deer.mp4",
+    "downloadVideoUrl": "assets/as_the_deer_bilingual.mp4",
     "audioUrl": "assets/as_the_deer.mp3",
+    "srtUrl": "assets/as_the_deer.srt",
     "videoId": "u97LgdHybVs",
     "duration": 244,
     "bgImage": "assets/worship_bg.jpg",
@@ -1057,9 +1059,10 @@ function selectWorshipSong(songId, requestedMode = null, autoPlay = false) {
   const btnStudioDlMp3 = document.getElementById('btnStudioDownloadMp3');
   const safeDlName = (song.titleKo || song.titleEn || 'worship').replace(/[^a-zA-Z0-9가-힣_-]/g, '_');
   if (btnStudioDlMp4) {
-    if (song.videoUrl) {
-      btnStudioDlMp4.href = song.videoUrl;
-      btnStudioDlMp4.setAttribute('download', `${safeDlName}_영상.mp4`);
+    const dlUrl = song.downloadVideoUrl || song.videoUrl;
+    if (dlUrl) {
+      btnStudioDlMp4.href = dlUrl;
+      btnStudioDlMp4.setAttribute('download', `${safeDlName}_한영자막_영상.mp4`);
       btnStudioDlMp4.style.display = 'inline-flex';
     } else {
       btnStudioDlMp4.style.display = 'none';
