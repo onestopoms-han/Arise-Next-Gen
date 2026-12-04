@@ -3743,9 +3743,10 @@ function renderRoutineDisplay() {
       const matchedSong = PRESET_PRAISE_SONGS.find(s => s.id === sId || (songTitleText && s.titleKo && songTitleText.includes(s.titleKo.split(' ')[0]))) || PRESET_PRAISE_SONGS.find(s => s.id === 'as-the-deer');
       if (matchedSong) {
         const safeName = (matchedSong.titleKo || '찬양').replace(/[^a-zA-Z0-9가-힣_-]/g, '_');
-        if (btnDlMp4 && matchedSong.videoUrl) {
-          btnDlMp4.href = matchedSong.videoUrl;
-          btnDlMp4.setAttribute('download', `${safeName}_영상.mp4`);
+        const dlVideoUrl = matchedSong.downloadVideoUrl || matchedSong.videoUrl;
+        if (btnDlMp4 && dlVideoUrl) {
+          btnDlMp4.href = dlVideoUrl;
+          btnDlMp4.setAttribute('download', `${safeName}_한영자막_영상.mp4`);
           btnDlMp4.style.display = 'inline-flex';
         }
         if (btnDlMp3 && matchedSong.audioUrl) {
