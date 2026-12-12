@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>The Original Me God Created | A Letter for You Today</title>
+  <meta name="description" content="We were made in the image of God—designed so that true satisfaction only comes in Him. Not fake happiness, but an unshakable answer in Christ (Phil 4:13)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="A Letter for You" />
+  <meta property="og:title" content="The Original Me God Created" />
+  <meta property="og:description" content="A quiet one-page letter on why having everything still leaves us empty—and the unshakable satisfaction found in Christ." />
+  <meta property="og:url" content="https://www.arisenextgen.org/roots/letter-en.html" />
+  <meta property="og:image" content="https://www.arisenextgen.org/roots/roots_letter_ep1_en.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper: #faf7f0;
+      --paper-outer: #efeae0;
+      --ink: #22201d;
+      --ink-soft: #433f39;
+      --muted: #8a8276;
+      --accent: #b07424;
+      --highlight: rgba(253, 230, 165, 0.72);
+      --line: #e4dbcc;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Lora', Georgia, serif;
+      background: var(--paper-outer);
+      color: var(--ink);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 20px 14px 44px;
+      line-height: 1.85;
+      -webkit-font-smoothing: antialiased;
+    }
+    .letter {
+      width: 100%;
+      max-width: 580px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      box-shadow: 0 18px 48px rgba(45, 36, 22, 0.09);
+      overflow: hidden;
+    }
+    .art-wrap {
+      position: relative;
+      width: 100%;
+      height: 275px;
+      overflow: hidden;
+    }
+    .art-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 35%;
+      display: block;
+    }
+    .art-wrap::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 115px;
+      background: linear-gradient(180deg, rgba(250,247,240,0) 0%, rgba(250,247,240,1) 100%);
+    }
+    .body { padding: 8px 34px 36px; }
+    .eyebrow {
+      font-size: 13.5px;
+      font-style: italic;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-size: 30px;
+      line-height: 1.3;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.015em;
+    }
+    .rule {
+      width: 44px;
+      height: 2px;
+      background: var(--accent);
+      margin: 20px 0 26px;
+      opacity: 0.75;
+    }
+    p {
+      font-size: 16px;
+      color: var(--ink-soft);
+      margin-bottom: 22px;
+    }
+    p.punch {
+      color: var(--ink);
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .verse-wrap { margin: 8px 0 24px; }
+    .verse {
+      display: inline;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+      background: linear-gradient(180deg, transparent 52%, var(--highlight) 52%);
+      padding: 0 3px;
+      line-height: 1.75;
+    }
+    .verse-ref {
+      display: block;
+      margin-top: 6px;
+      font-size: 13.5px;
+      font-style: italic;
+      color: var(--accent);
+    }
+    .closing { color: var(--ink); margin-bottom: 30px; }
+    .divider {
+      border: none;
+      border-top: 1px solid var(--line);
+      margin: 24px 0 18px;
+    }
+    .sign {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 18px;
+      line-height: 1.7;
+    }
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-family: 'Inter', -apple-system, sans-serif;
+    }
+    .btn {
+      flex: 1 1 140px;
+      border-radius: 999px;
+      padding: 12px 16px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+      transition: opacity 0.15s ease;
+    }
+    .btn:active { opacity: 0.8; }
+    .btn-send {
+      background: #2b2620;
+      color: #faf7f0;
+      border: 1px solid #2b2620;
+    }
+    .btn-img {
+      background: transparent;
+      color: #433f39;
+      border: 1px solid #cfc4b2;
+    }
+    .lang-switch {
+      display: block;
+      text-align: center;
+      margin-top: 18px;
+      font-family: 'Inter', sans-serif;
+      font-size: 12.5px;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .lang-switch span {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(18px);
+      background: #2b2620;
+      color: #faf7f0;
+      font-family: 'Inter', sans-serif;
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 500;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      white-space: nowrap;
+      z-index: 100;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 480px) {
+      .body { padding: 6px 24px 30px; }
+      h1 { font-size: 25px; }
+      p { font-size: 15.5px; }
+    }
+  </style>
+</head>
+<body>
+  <article class="letter">
+    <div class="art-wrap">
+      <img src="images/letter_ep1_watercolor.jpg" alt="Morning sunrise over a quiet hillside" />
+    </div>
+
+    <div class="body">
+      <div class="eyebrow">A Letter for You Today</div>
+      <h1>The Original Me God Created</h1>
+      <div class="rule"></div>
+
+      <p>
+        We were made in the image of God—designed so that true satisfaction only comes when everything is rightly under our rule.
+        Until then, nothing truly satisfies. That is why Michael Jackson, with all the money and fame in the world, died addicted to propofol and sedatives—why brilliant minds, billionaires, and leaders everyone envies still collapse—and why even people like Elon Musk or Donald Trump, who seem to have it all, cannot escape living inside endless trouble.
+      </p>
+
+      <p>
+        Some people claim they are satisfied. But the satisfaction here is not the self-deceiving fake happiness of a homeless man in a documentary who said,
+        "I have nothing, yet I am happy—the moment I pee in my clothes on a freezing winter night, it feels so warm that I am happy."
+      </p>
+
+      <p>
+        Real satisfaction and happiness come from the unshakable Image of God planted deep inside our soul—something no circumstance can ever destroy.
+        A deep peace that lets your soul finally exhale, "This is enough."
+        We are the people who have that. In short, we are people for whom all things are possible.
+      </p>
+
+      <p class="punch">"Really? Because it's not working for me." Well, I don't know about that—but Scripture says:</p>
+
+      <div class="verse-wrap">
+        <span class="verse">"I can do all things through Christ who strengthens me."</span>
+        <span class="verse-ref">— Philippians 4:13</span>
+      </div>
+
+      <p class="closing">
+        Not surface-level religion, but finding the root answer—living it out ourselves first, and passing it on to the next generation.
+      </p>
+
+      <hr class="divider" />
+      <div class="sign">
+        If this letter stayed with you, quietly pass it on to someone on your heart.<br />
+        Arise Next-Gen · www.arisenextgen.org
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-send" type="button" onclick="sendLetter()">Pass This Letter On</button>
+        <a class="btn btn-img" href="roots_letter_ep1_en.png" download="The_Original_Me_Letter.png">Save Letter Image</a>
+      </div>
+
+      <a class="lang-switch" href="letter.html">한국어로 읽기 → <span>Korean Version</span></a>
+    </div>
+  </article>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const LETTER_URL = 'https://www.arisenextgen.org/roots/letter-en.html';
+    let tmr;
+    function showToast(m) {
+      const t = document.getElementById('toast');
+      t.textContent = m;
+      t.classList.add('show');
+      clearTimeout(tmr);
+      tmr = setTimeout(() => t.classList.remove('show'), 2500);
+    }
+    async function sendLetter() {
+      const msg = "✉️ [A Letter for You] The Original Me God Created\n\nA quiet one-page read worth pausing for.\n" + LETTER_URL;
+      if (navigator.share) {
+        try { await navigator.share({ title: 'The Original Me God Created', text: 'A quiet one-page letter worth pausing for.', url: LETTER_URL }); return; } catch (e) {}
+      }
+      try { await navigator.clipboard.writeText(msg); } catch (e) {
+        const ta = document.createElement('textarea'); ta.value = msg; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
+      }
+      showToast('Link copied! Paste it to share this letter.');
+    }
+  </script>
+</body>
+</html>
