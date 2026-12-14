@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
@@ -12,7 +13,8 @@
   <meta property="og:url" content="https://www.arisenextgen.org/roots/letter.html" />
   <meta property="og:image" content="https://www.arisenextgen.org/roots/roots_letter_ep1.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" as="style" crossorigin
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   <style>
     :root {
       --paper: #faf7f0;
@@ -24,7 +26,13 @@
       --highlight: rgba(254, 226, 138, 0.78);
       --line: #e5dfd3;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
     body {
       font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
       background: var(--paper-outer);
@@ -37,6 +45,7 @@
       letter-spacing: -0.02em;
       -webkit-font-smoothing: antialiased;
     }
+
     .letter {
       width: 100%;
       max-width: 580px;
@@ -46,12 +55,14 @@
       box-shadow: 0 18px 48px rgba(45, 36, 22, 0.09);
       overflow: hidden;
     }
+
     .art-wrap {
       position: relative;
       width: 100%;
       height: 270px;
       overflow: hidden;
     }
+
     .art-wrap img {
       width: 100%;
       height: 100%;
@@ -59,6 +70,7 @@
       object-position: center 35%;
       display: block;
     }
+
     .art-wrap::after {
       content: "";
       position: absolute;
@@ -66,9 +78,11 @@
       right: 0;
       bottom: 0;
       height: 115px;
-      background: linear-gradient(180deg, rgba(250,247,240,0) 0%, rgba(250,247,240,1) 100%);
+      background: linear-gradient(180deg, rgba(250, 247, 240, 0) 0%, rgba(250, 247, 240, 1) 100%);
     }
+
     .body { padding: 8px 34px 36px; }
+
     .eyebrow {
       font-size: 13px;
       font-weight: 700;
@@ -76,6 +90,7 @@
       letter-spacing: -0.01em;
       margin-bottom: 8px;
     }
+
     h1 {
       font-size: 30px;
       line-height: 1.32;
@@ -90,6 +105,7 @@
       color: var(--muted);
       margin-top: 6px;
     }
+
     .rule {
       width: 44px;
       height: 2px;
@@ -97,42 +113,51 @@
       margin: 20px 0 26px;
       opacity: 0.75;
     }
+
     p {
       font-size: 16px;
       color: var(--ink-soft);
       margin-bottom: 22px;
       word-break: keep-all;
     }
+
     strong {
       color: var(--ink);
       font-weight: 700;
     }
+
     .hi {
       font-weight: 700;
       color: var(--ink);
       background: linear-gradient(180deg, transparent 52%, var(--highlight) 52%);
       padding: 0 3px;
     }
+
+
     .closing {
       color: var(--ink);
       margin-bottom: 30px;
     }
+
     .divider {
       border: none;
       border-top: 1px solid var(--line);
       margin: 26px 0 20px;
     }
+
     .sign {
       font-size: 13.5px;
       color: var(--muted);
       margin-bottom: 20px;
       line-height: 1.75;
     }
+
     .actions {
       display: flex;
       gap: 10px;
       flex-wrap: wrap;
     }
+
     .btn {
       flex: 1 1 140px;
       border-radius: 999px;
@@ -144,12 +169,17 @@
       text-align: center;
       transition: opacity 0.15s ease;
     }
-    .btn:active { opacity: 0.8; }
+
+    .btn:active {
+      opacity: 0.8;
+    }
+
     .btn-send {
       background: #2b2620;
       color: #faf7f0;
       border: 1px solid #2b2620;
     }
+
     .btn-img {
       background: transparent;
       color: #433f39;
@@ -167,6 +197,7 @@
       color: var(--accent);
       text-decoration: underline;
     }
+
     .toast {
       position: fixed;
       bottom: 24px;
@@ -184,7 +215,11 @@
       white-space: nowrap;
       z-index: 100;
     }
-    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
 
     @media (max-width: 480px) {
       .body { padding: 6px 24px 30px; }
@@ -193,6 +228,7 @@
     }
   </style>
 </head>
+
 <body>
   <article class="letter">
     <div class="art-wrap">
@@ -256,7 +292,10 @@
         <a class="btn btn-img" href="roots_letter_ep1.png" download="하나님이만드신원래의나_한장의편지.png">편지 이미지 저장</a>
       </div>
 
-      <a class="lang-switch" href="letter-en.html">Read in English → <span>English Version</span></a>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:20px;padding-top:14px;border-top:1px dashed #e5dfd3;font-size:12.5px;gap:10px;">
+        <a style="color:#8b95a1;text-decoration:none;" href="letter-en.html">English → <span style="color:#c47f17;text-decoration:underline;">EN</span></a>
+        <a style="color:#8b95a1;text-decoration:none;" href="letter-02.html">다음 편지 → <span style="color:#c47f17;text-decoration:underline;">#02 원시복음 (여인의 후손)</span></a>
+      </div>
     </div>
   </article>
 
@@ -275,7 +314,7 @@
     async function sendLetter() {
       const msg = "✉️ [성경이 말하는 근원을 찾아서 #01] 하나님이 만드신 원래의 나 (창 1:27-28)\n\n잠깐 멈춰서 읽어보면 좋은 한 장의 편지라 건네드립니다.\n" + LETTER_URL;
       if (navigator.share) {
-        try { await navigator.share({ title: '하나님이 만드신 원래의 나', text: '잠깐 멈춰서 읽어보면 좋은 한 장의 편지입니다.', url: LETTER_URL }); return; } catch (e) {}
+        try { await navigator.share({ title: '하나님이 만드신 원래의 나', text: '잠깐 멈춰서 읽어보면 좋은 한 장의 편지입니다.', url: LETTER_URL }); return; } catch (e) { }
       }
       try { await navigator.clipboard.writeText(msg); } catch (e) {
         const ta = document.createElement('textarea'); ta.value = msg; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
@@ -284,4 +323,5 @@
     }
   </script>
 </body>
+
 </html>

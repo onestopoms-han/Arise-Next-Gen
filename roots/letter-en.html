@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
@@ -14,7 +15,9 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap"
+    rel="stylesheet" />
   <style>
     :root {
       --paper: #faf7f0;
@@ -26,7 +29,13 @@
       --highlight: rgba(254, 226, 138, 0.78);
       --line: #e5dfd3;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
     body {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       background: var(--paper-outer);
@@ -39,6 +48,7 @@
       letter-spacing: -0.015em;
       -webkit-font-smoothing: antialiased;
     }
+
     .letter {
       width: 100%;
       max-width: 580px;
@@ -48,12 +58,14 @@
       box-shadow: 0 18px 48px rgba(45, 36, 22, 0.09);
       overflow: hidden;
     }
+
     .art-wrap {
       position: relative;
       width: 100%;
       height: 270px;
       overflow: hidden;
     }
+
     .art-wrap img {
       width: 100%;
       height: 100%;
@@ -61,6 +73,7 @@
       object-position: center 35%;
       display: block;
     }
+
     .art-wrap::after {
       content: "";
       position: absolute;
@@ -68,9 +81,13 @@
       right: 0;
       bottom: 0;
       height: 115px;
-      background: linear-gradient(180deg, rgba(250,247,240,0) 0%, rgba(250,247,240,1) 100%);
+      background: linear-gradient(180deg, rgba(250, 247, 240, 0) 0%, rgba(250, 247, 240, 1) 100%);
     }
-    .body { padding: 8px 34px 36px; }
+
+    .body {
+      padding: 8px 34px 36px;
+    }
+
     .eyebrow {
       font-size: 12.5px;
       font-weight: 700;
@@ -79,6 +96,7 @@
       color: var(--accent);
       margin-bottom: 8px;
     }
+
     h1 {
       font-size: 30px;
       line-height: 1.24;
@@ -93,6 +111,7 @@
       color: var(--muted);
       margin-top: 6px;
     }
+
     .rule {
       width: 44px;
       height: 2px;
@@ -100,11 +119,13 @@
       margin: 20px 0 26px;
       opacity: 0.75;
     }
+
     p {
       font-size: 15.5px;
       color: var(--ink-soft);
       margin-bottom: 20px;
     }
+
     strong {
       color: var(--ink);
       font-weight: 700;
@@ -115,6 +136,7 @@
       background: linear-gradient(180deg, transparent 52%, var(--highlight) 52%);
       padding: 0 3px;
     }
+
     .closing {
       color: var(--ink);
       margin-bottom: 30px;
@@ -124,17 +146,20 @@
       border-top: 1px solid var(--line);
       margin: 24px 0 18px;
     }
+
     .sign {
       font-size: 13.5px;
       color: var(--muted);
       margin-bottom: 18px;
       line-height: 1.7;
     }
+
     .actions {
       display: flex;
       gap: 10px;
       flex-wrap: wrap;
     }
+
     .btn {
       flex: 1 1 140px;
       border-radius: 999px;
@@ -146,17 +171,23 @@
       text-align: center;
       transition: opacity 0.15s ease;
     }
-    .btn:active { opacity: 0.8; }
+
+    .btn:active {
+      opacity: 0.8;
+    }
+
     .btn-send {
       background: #2b2620;
       color: #faf7f0;
       border: 1px solid #2b2620;
     }
+
     .btn-img {
       background: transparent;
       color: #433f39;
       border: 1px solid #cfc4b2;
     }
+
     .lang-switch {
       display: block;
       text-align: center;
@@ -165,10 +196,12 @@
       color: var(--muted);
       text-decoration: none;
     }
+
     .lang-switch span {
       color: var(--accent);
       text-decoration: underline;
     }
+
     .toast {
       position: fixed;
       bottom: 24px;
@@ -186,7 +219,11 @@
       white-space: nowrap;
       z-index: 100;
     }
-    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
 
     @media (max-width: 480px) {
       .body { padding: 6px 24px 30px; }
@@ -195,6 +232,7 @@
     }
   </style>
 </head>
+
 <body>
   <article class="letter">
     <div class="art-wrap">
@@ -253,10 +291,14 @@
 
       <div class="actions">
         <button class="btn btn-send" type="button" onclick="sendLetter()">Pass This Letter On</button>
-        <a class="btn btn-img" href="roots_letter_ep1_en.png" download="The_Original_Me_Letter.png">Save Letter Image</a>
+        <a class="btn btn-img" href="roots_letter_ep1_en.png" download="The_Original_Me_Letter.png">Save Letter
+          Image</a>
       </div>
 
-      <a class="lang-switch" href="letter.html">한국어로 읽기 → <span>Korean Version</span></a>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:20px;padding-top:14px;border-top:1px dashed #e5dfd3;font-size:12.5px;gap:10px;">
+        <a style="color:#8b95a1;text-decoration:none;" href="letter.html">한국어 → <span style="color:#c47f17;text-decoration:underline;">KO</span></a>
+        <a style="color:#8b95a1;text-decoration:none;" href="letter-02-en.html">Next Letter → <span style="color:#c47f17;text-decoration:underline;">#02 First Gospel</span></a>
+      </div>
     </div>
   </article>
 
@@ -275,7 +317,7 @@
     async function sendLetter() {
       const msg = "✉️ [Finding the Biblical Roots #01] The Original Me God Created (Gen 1:27–28)\n\nA quiet one-page read worth pausing for.\n" + LETTER_URL;
       if (navigator.share) {
-        try { await navigator.share({ title: 'The Original Me God Created', text: 'A quiet one-page letter worth pausing for.', url: LETTER_URL }); return; } catch (e) {}
+        try { await navigator.share({ title: 'The Original Me God Created', text: 'A quiet one-page letter worth pausing for.', url: LETTER_URL }); return; } catch (e) { }
       }
       try { await navigator.clipboard.writeText(msg); } catch (e) {
         const ta = document.createElement('textarea'); ta.value = msg; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
@@ -284,4 +326,5 @@
     }
   </script>
 </body>
+
 </html>
