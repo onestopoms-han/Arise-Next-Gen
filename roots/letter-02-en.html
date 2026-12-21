@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
-  <title>Finding the Biblical Roots #02 | The First Gospel — Offspring of the Woman (Gen 3:15, 21)</title>
-  <meta name="description" content="Why does Christianity say salvation is in Christ alone? Not arrogance, but the difference between religion and life — Adam's line vs. the Offspring of the Woman." />
+  <title>Finding the Biblical Roots #02 | Original Sin — Fallen Into Absolute Despair (Gen 3)</title>
+  <meta name="description" content="Why did humanity fall into absolute despair? Broken trust, the ten symptoms of Genesis 3, and the only way out in Jesus Christ." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Finding the Biblical Roots" />
-  <meta property="og:title" content="Finding the Biblical Roots #02 | The First Gospel — Offspring of the Woman (Gen 3:15, 21)" />
-  <meta property="og:description" content="Is Christianity narrow-minded? Understanding why a sinful human can never save another sinner—and why only Christ can." />
+  <meta property="og:title" content="Finding the Biblical Roots #02 | Original Sin — Fallen Into Absolute Despair (Gen 3)" />
+  <meta property="og:description" content="Why did humanity fall into absolute despair? Broken trust, the ten symptoms of Genesis 3, and the only way out in Jesus Christ." />
   <meta property="og:url" content="https://www.arisenextgen.org/roots/letter-02-en.html" />
   <meta property="og:image" content="https://www.arisenextgen.org/roots/roots_letter_ep2_en.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -19,8 +19,8 @@
     :root {
       --paper: #faf7f0;
       --paper-outer: #efeae0;
-      --ink: #181c22;
-      --ink-soft: #374151;
+      --ink: #191f28;
+      --ink-soft: #333d4b;
       --muted: #8b95a1;
       --accent: #c47f17;
       --highlight: rgba(254, 226, 138, 0.78);
@@ -35,8 +35,8 @@
       display: flex;
       justify-content: center;
       padding: 20px 14px 44px;
-      line-height: 1.8;
-      letter-spacing: -0.015em;
+      line-height: 1.84;
+      letter-spacing: -0.02em;
       -webkit-font-smoothing: antialiased;
     }
     .letter {
@@ -64,31 +64,28 @@
     .art-wrap::after {
       content: "";
       position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
+      left: 0; right: 0; bottom: 0;
       height: 115px;
       background: linear-gradient(180deg, rgba(250,247,240,0) 0%, rgba(250,247,240,1) 100%);
     }
     .body { padding: 8px 34px 36px; }
     .eyebrow {
-      font-size: 12.5px;
+      font-size: 13px;
       font-weight: 700;
-      letter-spacing: 0.02em;
-      text-transform: uppercase;
       color: var(--accent);
+      text-transform: uppercase; letter-spacing: 0.02em;
       margin-bottom: 8px;
     }
     h1 {
       font-size: 29px;
-      line-height: 1.24;
+      line-height: 1.3;
       font-weight: 800;
       color: var(--ink);
       letter-spacing: -0.03em;
     }
     .title-ref {
       display: inline-block;
-      font-size: 14.5px;
+      font-size: 15px;
       font-weight: 600;
       color: var(--muted);
       margin-top: 6px;
@@ -101,34 +98,61 @@
       opacity: 0.75;
     }
     h2 {
-      font-size: 17px;
+      font-size: 17.5px;
       font-weight: 800;
       color: var(--ink);
-      margin: 24px 0 9px;
+      margin: 26px 0 10px;
       letter-spacing: -0.02em;
     }
     p {
-      font-size: 15.5px;
+      font-size: 16px;
       color: var(--ink-soft);
       margin-bottom: 18px;
+      word-break: keep-all;
     }
     strong { color: var(--ink); font-weight: 700; }
-    .hi {
-      font-weight: 700;
+    ol.points {
+      list-style: none;
+      margin: 0 0 22px;
+      padding: 0;
+    }
+    ol.points li {
+      position: relative;
+      padding-left: 34px;
+      margin-bottom: 11px;
+      font-size: 15.5px;
+      color: var(--ink-soft);
+      word-break: keep-all;
+    }
+    ol.points li .num {
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-weight: 800;
+      color: var(--accent);
+      font-size: 15px;
+    }
+    .conclusion {
+      margin: 14px 0 28px;
+      font-size: 17.5px;
+      line-height: 1.8;
+      font-weight: 800;
       color: var(--ink);
+    }
+    .hi {
       background: linear-gradient(180deg, transparent 52%, var(--highlight) 52%);
-      padding: 0 3px;
+      padding: 0 4px;
     }
     .divider {
       border: none;
       border-top: 1px solid var(--line);
-      margin: 24px 0 18px;
+      margin: 26px 0 20px;
     }
     .sign {
       font-size: 13.5px;
       color: var(--muted);
-      margin-bottom: 18px;
-      line-height: 1.7;
+      margin-bottom: 20px;
+      line-height: 1.75;
     }
     .actions {
       display: flex;
@@ -144,9 +168,7 @@
       cursor: pointer;
       text-decoration: none;
       text-align: center;
-      transition: opacity 0.15s ease;
     }
-    .btn:active { opacity: 0.8; }
     .btn-send {
       background: #2b2620;
       color: #faf7f0;
@@ -166,15 +188,10 @@
       border-top: 1px dashed var(--line);
       font-size: 12.5px;
       gap: 10px;
+      flex-wrap: wrap;
     }
-    .nav-links a {
-      color: var(--muted);
-      text-decoration: none;
-    }
-    .nav-links a span {
-      color: var(--accent);
-      text-decoration: underline;
-    }
+    .nav-links a { color: var(--muted); text-decoration: none; }
+    .nav-links a span { color: var(--accent); text-decoration: underline; }
     .toast {
       position: fixed;
       bottom: 24px;
@@ -193,63 +210,68 @@
       z-index: 100;
     }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
-
     @media (max-width: 480px) {
       .body { padding: 6px 24px 30px; }
-      h1 { font-size: 24px; }
-      p { font-size: 15px; }
+      h1 { font-size: 25px; }
+      p { font-size: 15.5px; }
     }
   </style>
 </head>
 <body>
   <article class="letter">
     <div class="art-wrap">
-      <img src="images/letter_ep2_watercolor.jpg" alt="Morning light illuminating a new sprout" />
+      <img src="images/letter_original_sin_watercolor.jpg" alt="Original Sin — Fallen Into Absolute Despair" />
     </div>
-
     <div class="body">
       <div class="eyebrow">Finding the Biblical Roots · #02</div>
-      <h1>The First Gospel — Descendants of Adam</h1>
-      <span class="title-ref">Genesis 3:15, 21</span>
+      <h1>Original Sin — Fallen Into Absolute Despair</h1>
+      <span class="title-ref">Genesis 3</span>
       <div class="rule"></div>
-
-      <p>
-        Even while going to church as a teenager, I wondered: "Why do Christians say there is no salvation in other religions—only in Christianity?"
-        Not knowing the difference between religion and life, I used to think Christianity was narrow-minded.
-        This isn't about saying other religions are bad; we need to understand <strong>why no other religion can save us.</strong>
-      </p>
-
-      <h2>Descendants of Adam</h2>
-      <p>
-        Ever since Adam sinned, every human being is born a sinner with original sin.
-        Everyone born after Adam has sinned (Rom 3:23)—not a single person is without sin: <strong>"None is righteous, no, not one" (Rom 3:10).</strong>
-        We cannot water this down just to sound polite.
-        <span class="hi">A sinful human being cannot be a savior.</span>
-        No matter how noble someone's character, how brilliant their mind, or how kind their heart, a sinner cannot rescue another sinner.
-        Even the most gifted religious founder or spiritual leader still has sin—and therefore cannot be our Savior.
-      </p>
-
+            <p>I was created to enjoy God&#x27;s infinite power, be fully satisfied, and rule over all things—so why am I trapped in absolute despair? Someone might ask, &quot;Why do you view everything so pessimistically?&quot; It isn&#x27;t pessimism; it is spiritual reality.</p>
+      <h2>Why Did Humanity Fall Into Absolute Despair?</h2>
+      <p>Because humanity ate the forbidden fruit. God&#x27;s command not to eat it symbolized trust and faith in His Word. God did not pettily throw all mankind into ruin over a single piece of fruit. The Genesis 3 crisis entered the world because Adam and Eve fell into unbelief.</p>
+      <p>Unbelief simply means refusing to trust. Marriage, friendships, business—every relationship on earth stands on trust. When trust breaks, the relationship breaks. Humanity chose to trust Satan&#x27;s words and discard God&#x27;s Word, separating us from God. Amazingly, the only way to restore that broken relationship is the same: trusting—believing in Jesus Christ—to meet God again.</p>
+      <h2>The Root Problem That Came Upon All Humanity</h2>
+      <p>Without a single exception, every human being inherited a root problem:</p>
+      <ol class="points">
+      <li><span class="num">1)</span>Separation from God (Gen 3:1–6)</li>
+      <li><span class="num">2)</span>Sin (Rom 3:10, 23) — trapped in a state unable to live without sinning</li>
+      <li><span class="num">3)</span>Satan (John 8:44) — enslaved under Satan&#x27;s grip with no way to escape on our own</li>
+      </ol>
+      <h2>What Is the Genesis 3 Problem?</h2>
+      <ol class="points">
+      <li><span class="num">1)</span>Gen 3:5 &#x27;You will be like God&#x27; — wanting to be one&#x27;s own god (the core New Age lie)</li>
+      <li><span class="num">2)</span>Gen 3:5 &#x27;Knowing good and evil&#x27; — judging and condemning</li>
+      <li><span class="num">3)</span>Gen 3:7 &#x27;Eyes were opened&#x27; — spiritual eyes closed, fleshly eyes opened</li>
+      <li><span class="num">4)</span>Gen 3:7 &#x27;Knew they were naked&#x27; — shame</li>
+      <li><span class="num">5)</span>Gen 3:7 &#x27;Sewed fig leaves together&#x27; — self-packaging, legalism, morality, pretending</li>
+      <li><span class="num">6)</span>Gen 3:8 &#x27;Hid from the presence of God&#x27; — the folly of thinking we can avoid God</li>
+      <li><span class="num">7)</span>Gen 3:8 &#x27;They hid themselves&#x27; — guilt</li>
+      <li><span class="num">8)</span>Gen 3:10 &#x27;I was afraid&#x27; — worry, anxiety, fear</li>
+      <li><span class="num">9)</span>Gen 3:12 &#x27;The woman whom You gave me&#x27; — resentment and blaming God</li>
+      <li><span class="num">10)</span>Gen 3:13 &#x27;The serpent deceived me&#x27; — making excuses</li>
+      </ol>
+      <p><strong>Humanity&#x27;s root problem has remained identical from the beginning until today.</strong></p>
+      <h2>Humanity&#x27;s Present Reality — Absolute Despair</h2>
+      <p>We fell into a state where nothing truly works—trapped in anxiety, restlessness, worry, neurosis, depression, helplessness, insomnia, social withdrawal, panic disorder, suicide, violence, addiction, broken relationships, and endless stress with no way out.</p>
+      <p class="conclusion"><span class="hi">When you realize Genesis 3 is not merely Adam and Eve&#x27;s story but your own present problem—and believe that no one on earth except Jesus Christ can bring you back to God, solve your sin, and free you from Satan&#x27;s hand—you finally step out of absolute despair.</span></p>
       <hr class="divider" />
       <div class="sign">
         If this letter stayed with you, quietly pass it on to someone on your heart.<br />
         Arise Next-Gen · www.arisenextgen.org
       </div>
-
       <div class="actions">
         <button class="btn btn-send" type="button" onclick="sendLetter()">Pass This Letter On</button>
-        <a class="btn btn-img" href="roots_letter_ep2_en.png" download="First_Gospel_Offspring_of_Woman.png">Save Letter Image</a>
+        <a class="btn btn-img" href="roots_letter_ep2_en.png" download="02_Original_Sin_Absolute_Despair.png">Save Letter Image</a>
       </div>
-
       <div class="nav-links">
         <a href="letter-en.html">← <span>#01 Original Me</span></a>
         <a href="letter-02.html"><span>KO</span></a>
-        <a href="letter-03-en.html">Next → <span>#03 Offspring</span></a>
+        <a href="letter-03-en.html">Next → <span>#03 Adam's Line</span></a>
       </div>
     </div>
   </article>
-
   <div class="toast" id="toast"></div>
-
   <script>
     const LETTER_URL = 'https://www.arisenextgen.org/roots/letter-02-en.html';
     let tmr;
@@ -261,9 +283,9 @@
       tmr = setTimeout(() => t.classList.remove('show'), 2500);
     }
     async function sendLetter() {
-      const msg = "✉️ [Finding the Biblical Roots #02] The First Gospel — Offspring of the Woman (Gen 3:15, 21)\n\nReligion vs. Life — a quiet one-page letter worth reading.\n" + LETTER_URL;
+      const msg = "✉️ [Finding the Biblical Roots #02 | Original Sin — Fallen Into Absolute Despair (Gen 3)]\n\n" + LETTER_URL;
       if (navigator.share) {
-        try { await navigator.share({ title: 'The First Gospel — Offspring of the Woman', text: 'Religion vs. Life — a one-page letter.', url: LETTER_URL }); return; } catch (e) {}
+        try { await navigator.share({ title: 'Original Sin — Fallen Into Absolute Despair', url: LETTER_URL }); return; } catch (e) {}
       }
       try { await navigator.clipboard.writeText(msg); } catch (e) {
         const ta = document.createElement('textarea'); ta.value = msg; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);

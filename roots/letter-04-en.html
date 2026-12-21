@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
-  <title>Finding the Biblical Roots #04 | The Way of Salvation — Garments of Skin (Gen 3:21)</title>
-  <meta name="description" content="Just as God clothed humanity's shame with garments of skin, Jesus the Lamb shed His blood on the cross to cover our sin. Only through Christ can we be freed." />
+  <title>Finding the Biblical Roots #04 | Offspring of the Woman (Gen 3:15)</title>
+  <meta name="description" content="Six biblical qualifications of the Savior—fulfilled in all of human history by Jesus Christ alone." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Finding the Biblical Roots" />
-  <meta property="og:title" content="Finding the Biblical Roots #04 | The Way of Salvation — Garments of Skin (Gen 3:21)" />
-  <meta property="og:description" content="Only through Christ can we meet God and escape sin, the curse, and the grip of Satan." />
+  <meta property="og:title" content="Finding the Biblical Roots #04 | Offspring of the Woman (Gen 3:15)" />
+  <meta property="og:description" content="Six biblical qualifications of the Savior—fulfilled in all of human history by Jesus Christ alone." />
   <meta property="og:url" content="https://www.arisenextgen.org/roots/letter-04-en.html" />
   <meta property="og:image" content="https://www.arisenextgen.org/roots/roots_letter_ep4_en.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -19,8 +19,8 @@
     :root {
       --paper: #faf7f0;
       --paper-outer: #efeae0;
-      --ink: #181c22;
-      --ink-soft: #374151;
+      --ink: #191f28;
+      --ink-soft: #333d4b;
       --muted: #8b95a1;
       --accent: #c47f17;
       --highlight: rgba(254, 226, 138, 0.78);
@@ -35,8 +35,8 @@
       display: flex;
       justify-content: center;
       padding: 20px 14px 44px;
-      line-height: 1.82;
-      letter-spacing: -0.015em;
+      line-height: 1.84;
+      letter-spacing: -0.02em;
       -webkit-font-smoothing: antialiased;
     }
     .letter {
@@ -64,31 +64,28 @@
     .art-wrap::after {
       content: "";
       position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
+      left: 0; right: 0; bottom: 0;
       height: 115px;
       background: linear-gradient(180deg, rgba(250,247,240,0) 0%, rgba(250,247,240,1) 100%);
     }
     .body { padding: 8px 34px 36px; }
     .eyebrow {
-      font-size: 12.5px;
+      font-size: 13px;
       font-weight: 700;
-      letter-spacing: 0.02em;
-      text-transform: uppercase;
       color: var(--accent);
+      text-transform: uppercase; letter-spacing: 0.02em;
       margin-bottom: 8px;
     }
     h1 {
-      font-size: 28px;
-      line-height: 1.24;
+      font-size: 29px;
+      line-height: 1.3;
       font-weight: 800;
       color: var(--ink);
       letter-spacing: -0.03em;
     }
     .title-ref {
       display: inline-block;
-      font-size: 14.5px;
+      font-size: 15px;
       font-weight: 600;
       color: var(--muted);
       margin-top: 6px;
@@ -100,16 +97,45 @@
       margin: 20px 0 26px;
       opacity: 0.75;
     }
+    h2 {
+      font-size: 17.5px;
+      font-weight: 800;
+      color: var(--ink);
+      margin: 26px 0 10px;
+      letter-spacing: -0.02em;
+    }
     p {
       font-size: 16px;
       color: var(--ink-soft);
-      margin-bottom: 22px;
+      margin-bottom: 18px;
+      word-break: keep-all;
     }
     strong { color: var(--ink); font-weight: 700; }
+    ol.points {
+      list-style: none;
+      margin: 0 0 22px;
+      padding: 0;
+    }
+    ol.points li {
+      position: relative;
+      padding-left: 34px;
+      margin-bottom: 11px;
+      font-size: 15.5px;
+      color: var(--ink-soft);
+      word-break: keep-all;
+    }
+    ol.points li .num {
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-weight: 800;
+      color: var(--accent);
+      font-size: 15px;
+    }
     .conclusion {
-      margin: 8px 0 28px;
+      margin: 14px 0 28px;
       font-size: 17.5px;
-      line-height: 1.75;
+      line-height: 1.8;
       font-weight: 800;
       color: var(--ink);
     }
@@ -120,13 +146,13 @@
     .divider {
       border: none;
       border-top: 1px solid var(--line);
-      margin: 24px 0 18px;
+      margin: 26px 0 20px;
     }
     .sign {
       font-size: 13.5px;
       color: var(--muted);
-      margin-bottom: 18px;
-      line-height: 1.7;
+      margin-bottom: 20px;
+      line-height: 1.75;
     }
     .actions {
       display: flex;
@@ -142,9 +168,7 @@
       cursor: pointer;
       text-decoration: none;
       text-align: center;
-      transition: opacity 0.15s ease;
     }
-    .btn:active { opacity: 0.8; }
     .btn-send {
       background: #2b2620;
       color: #faf7f0;
@@ -164,15 +188,10 @@
       border-top: 1px dashed var(--line);
       font-size: 12.5px;
       gap: 10px;
+      flex-wrap: wrap;
     }
-    .nav-links a {
-      color: var(--muted);
-      text-decoration: none;
-    }
-    .nav-links a span {
-      color: var(--accent);
-      text-decoration: underline;
-    }
+    .nav-links a { color: var(--muted); text-decoration: none; }
+    .nav-links a span { color: var(--accent); text-decoration: underline; }
     .toast {
       position: fixed;
       bottom: 24px;
@@ -191,65 +210,49 @@
       z-index: 100;
     }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
-
     @media (max-width: 480px) {
       .body { padding: 6px 24px 30px; }
-      h1 { font-size: 24px; }
-      p { font-size: 15px; }
-      .conclusion { font-size: 16.5px; }
+      h1 { font-size: 25px; }
+      p { font-size: 15.5px; }
     }
   </style>
 </head>
 <body>
   <article class="letter">
     <div class="art-wrap">
-      <img src="images/letter_ep4_watercolor.jpg" alt="A gentle white lamb in morning dawn light" />
+      <img src="images/letter_ep3_watercolor.jpg" alt="Offspring of the Woman" />
     </div>
-
     <div class="body">
       <div class="eyebrow">Finding the Biblical Roots · #04</div>
-      <h1>The Way of Salvation — Garments of Skin</h1>
-      <span class="title-ref">Genesis 3:21</span>
+      <h1>Offspring of the Woman</h1>
+      <span class="title-ref">Genesis 3:15</span>
       <div class="rule"></div>
-
-      <p>
-        To rescue humanity from absolute despair, God had an animal slain to shed its blood in place of our sin, and covered our shame with garments of skin.
-        In the very same way, <strong>Jesus the Lamb of God died and shed His blood on the cross—covering the shame of our sin with the garment of His blood.</strong>
-      </p>
-
-      <p>
-        Scripture says that being separated from God is itself sin, so no one can live without sinning.
-        No human being can bear the curse that comes from sin.
-        Countless people cry out, <strong>"Why me?"</strong>
-        We are all sinners, and even when we perish and fail under that sin, there is nothing we can do on our own (Rom 6:23).
-        That is why the Offspring of the Woman—Christ—had to come.
-      </p>
-
-      <p class="conclusion">
-        <span class="hi">Only through Christ can we meet God and be freed from sin, from the curse, and from the grip of Satan.</span>
-      </p>
-
+            <ol class="points">
+      <li><span class="num">1)</span>The One who saves humanity cannot come through ordinary human birth, but through God&#x27;s completely different way—the Offspring of the Woman, born of the virgin Mary (Isaiah 7:14).</li>
+      <li><span class="num">2)</span>He must be completely without sin (Hebrews 4:15).</li>
+      <li><span class="num">3)</span>He must come as truly God and truly man (John 1:1, 14). He must be truly man to represent humanity, and truly God to bear God&#x27;s wrath and accomplish complete salvation.</li>
+      <li><span class="num">4)</span>He must die on the cross in the place of our sins (Mark 10:45).</li>
+      <li><span class="num">5)</span>He shattered the power of death, rose again, and crushed the power of Satan (Acts 2:24; Hebrews 2:14–15).</li>
+      <li><span class="num">6)</span>He will return again as our coming King (Acts 1:11).</li>
+      </ol>
+      <p class="conclusion"><span class="hi">In all of human history, the only One who can fulfill every single one of these is Jesus Christ alone.</span></p>
       <hr class="divider" />
       <div class="sign">
         If this letter stayed with you, quietly pass it on to someone on your heart.<br />
         Arise Next-Gen · www.arisenextgen.org
       </div>
-
       <div class="actions">
         <button class="btn btn-send" type="button" onclick="sendLetter()">Pass This Letter On</button>
-        <a class="btn btn-img" href="roots_letter_ep4_en.png" download="Way_of_Salvation_Garments_of_Skin.png">Save Letter Image</a>
+        <a class="btn btn-img" href="roots_letter_ep4_en.png" download="04_Offspring_of_the_Woman.png">Save Letter Image</a>
       </div>
-
       <div class="nav-links">
-        <a href="letter-03-en.html">← <span>#03 Offspring</span></a>
-        <a href="letter-en.html"><span>#01 Start</span></a>
-        <a href="letter-04.html"><span>한국어 →</span></a>
+        <a href="letter-03-en.html">← <span>#03 Adam's Line</span></a>
+        <a href="letter-04.html"><span>KO</span></a>
+        <a href="letter-05-en.html">Next → <span>#05 Garments of Skin</span></a>
       </div>
     </div>
   </article>
-
   <div class="toast" id="toast"></div>
-
   <script>
     const LETTER_URL = 'https://www.arisenextgen.org/roots/letter-04-en.html';
     let tmr;
@@ -261,9 +264,9 @@
       tmr = setTimeout(() => t.classList.remove('show'), 2500);
     }
     async function sendLetter() {
-      const msg = "✉️ [Finding the Biblical Roots #04] The Way of Salvation — Garments of Skin (Gen 3:21)\n\nOnly through Christ can we be freed from sin, the curse, and the grip of Satan.\n" + LETTER_URL;
+      const msg = "✉️ [Finding the Biblical Roots #04 | Offspring of the Woman (Gen 3:15)]\n\n" + LETTER_URL;
       if (navigator.share) {
-        try { await navigator.share({ title: 'The Way of Salvation — Garments of Skin', text: 'Only through Christ can we be freed.', url: LETTER_URL }); return; } catch (e) {}
+        try { await navigator.share({ title: 'Offspring of the Woman', url: LETTER_URL }); return; } catch (e) {}
       }
       try { await navigator.clipboard.writeText(msg); } catch (e) {
         const ta = document.createElement('textarea'); ta.value = msg; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
