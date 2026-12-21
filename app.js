@@ -4992,16 +4992,16 @@ function getWordPresentationData() {
     };
   }
 
-  // Default: 원죄 (Original Sin) — 창세기 3장 문제 (11월 1일 말씀) - 1~14절 완본 수록
+  // Default: 2번 원죄-절대절망에 빠진 나 (창3장) (11월 1일 말씀) - 1~14절 완본 수록
   return {
     meetingTitle: custom ? "어라이즈 넥스트젠 30분 기도모임" : "2026 어라이즈 넥스트젠 30분 기도모임",
     meetingTitleEn: "2026 Arise Next-Gen 30-Minute Prayer Meeting · Step 2: Next-Gen Gospel Message",
     meetingSub: "4단계 순서 중 2단계: 후대 복음 말씀 (5분)",
-    title: "원죄 (Original Sin) — 창세기 3장 문제",
-    titleEn: "Original Sin — The Genesis 3 Problem",
+    title: "원죄 (Original Sin) — 절대절망에 빠진 나 (창3장)",
+    titleEn: "Original Sin — Myself Fallen into Absolute Despair (Genesis 3)",
     scripture: "창세기 3:1-14 (Genesis 3:1-14)",
-    theme: "인간의 근본문제, 찾아온 문제, 절대절망과 오직 그리스도의 필요성",
-    themeEn: "The Fundamental Problem of Humanity, Absolute Despair, and the Necessity of Christ Alone",
+    theme: "불신앙으로 깨어진 하나님과의 신뢰, 창세기 3장의 근원적 문제, 그리고 오직 예수 그리스도",
+    themeEn: "Trust Broken by Unbelief, the Root Problem of Genesis 3, and Salvation Through Jesus Christ Alone",
     pdfUrl: "후대복음말씀_원죄.pdf",
     meetingTime: custom ? (custom.displayDate || custom.date || "2026년 11월 1일 (일) 19:50") : "매월 첫 주일 호주 AEST 7:50 PM (한국 18:50) · First Sunday 7:50 PM AEST / 6:50 PM KST",
     scriptureKorean: [
@@ -5039,18 +5039,18 @@ function getWordPresentationData() {
     points: [
       {
         num: 1,
-        titleKo: `1. 모든 인간의 근본문제\n\n1) 하나님 떠남\n2) 죄-하나님 떠나 있는게 죄, 죄를 지을수 밖에 없는 상태\n3) 사탄- 마귀위 종, 운명팔자에서 빠져 나올수 없게 됨`,
-        titleEn: `1. The fundamental problem of all humanity\n\n1) Separation from God\n2) Sin—Being apart from God is sin; a state in which one cannot help but commit sins.\n3) Satan—Becoming a slave to the devil, trapped in a destiny or fate from which one cannot escape.`
+        titleKo: `[왜 절대절망 속에 빠진 것일까? — 깨어진 신뢰]\n선악과는 하나님의 명령에 대한 신뢰(믿음)의 상징이다. 인간이 사탄의 말을 신뢰하고 하나님의 말씀을 버림으로 신뢰가 깨어져 하나님과 헤어지게 되었다. 깨어진 관계가 회복되는 길도 오직 하나, 예수님을 믿는 것(신뢰함)으로 하나님을 다시 만나는 것이다.\n\n1. 한 사람도 예외없이 모든 인간은 근원적인 문제를 가지게 됐다.\n1) 하나님 떠남 (창3:1-6)\n2) 죄 (롬3:10, 23) — 죄를 안 짓고 살 수 없는 상태가 됨\n3) 사탄 (요8:44) — 사탄이 영혼의 아비가 되어 아무리 몸부림쳐도 빠져 나올 수 없게 됨`,
+        titleEn: `[Why Did We Fall into Absolute Despair? — Broken Trust]\nThe forbidden fruit symbolized trust (faith) in God's command. Humanity trusted Satan's words and forsook God's Word, breaking trust and separating from God. Remarkably, the only way this broken relationship is restored is also through trust—believing in Jesus Christ to meet God again.\n\n1. Without exception, every human being came to have a fundamental problem:\n1) Separation from God (Gen 3:1-6)\n2) Sin (Rom 3:10, 23) — A state where no one can live without sinning\n3) Satan (John 8:44) — Satan became the father of our soul; no matter how hard we struggle, we cannot escape`
       },
       {
         num: 2,
-        titleKo: `2. 그래서 찾아온 문제\n\n• 하나님과 같이 되어-자기가 신이 되고 싶은-뉴에이지 사상 -하나님 없이 인간 스스로 신이 될수 있다는 사상\n• 선악을-판단, 정죄\n• 눈이 밝아져-영적 눈 닫히고 육신의 눈 열림\n• 벗은 줄을 알고-수치심\n• 무화과나무 잎을 엮어 치마-포장,율법,윤리,도덕,착함, 진실함\n• 낯을 피하여-어리석음\n• 숨은지라-죄의식\n• 두려워하여-걱정,염려,두려움\n• 하나님이 주셔서-원망\n• 꾀므로-핑계`,
-        titleEn: `2. The problems that ensued\n\n• "To become like God"—The desire to be one's own god (New Age ideology)—The belief that humans can become gods on their own, without God.\n• "Knowledge of good and evil"—judging and condemning.\n• "Their eyes were opened"—spiritual eyes closed, while physical (fleshly) eyes opened.\n• "Realized they were naked"—shame\n• "Sewed fig leaves together to make coverings"—covering up through legalism, ethics, morality, "goodness," or sincerity.\n• "Hid from His presence"—foolishness.\n• "Hid themselves"—a sense of guilt.\n• "Were afraid"—worry, anxiety, and fear.\n• "The woman You put here"—resentment/blaming others.\n• "The Serpent Deceived me"—making excuses.`
+        titleKo: `2. 창 3장 문제가 무엇인가?\n\n1) 창3:5 하나님과 같이 되어 — 자기가 신이 되고 싶은 (New Age 근본 사상: 하나님 없이 인간 스스로 신이 될 수 있다는 사상)\n2) 창3:5 선악을 — 판단, 정죄\n3) 창3:7 눈이 밝아져 — 영적 눈이 닫히고 육신의 눈 열림\n4) 창3:7 벗은 줄을 알고 — 수치심\n5) 창3:7 무화과나무 잎을 엮어 치마 — 포장, 율법, 윤리, 도덕, 착함, 진실\n6) 창3:8 낯을 피하여 — 하나님의 낯을 피할 수 있을 거라는 어리석음\n7) 창3:8 숨은지라 — 죄의식\n8) 창3:10 두려워하여 — 걱정, 염려, 두려움\n9) 창3:12 하나님이 주셔서 — 원망\n10) 창3:13 뱀이 나를 꾀므로 — 핑계\n인간의 근원적인 문제는 처음부터 지금까지 동일하다.`,
+        titleEn: `2. What Is the Genesis 3 Problem?\n\n1) Gen 3:5 "To become like God" — Wanting to be one's own god (New Age root ideology: humans can become gods without God)\n2) Gen 3:5 "Knowing good and evil" — Judging and condemning\n3) Gen 3:7 "Their eyes were opened" — Spiritual eyes closed, physical eyes opened\n4) Gen 3:7 "Realized they were naked" — Shame\n5) Gen 3:7 "Sewed fig leaves together" — Covering up, legalism, ethics, morality, goodness, sincerity\n6) Gen 3:8 "Hid from His presence" — Foolishness of thinking one can hide from God\n7) Gen 3:8 "They hid" — Sense of guilt\n8) Gen 3:10 "I was afraid" — Worry, anxiety, and fear\n9) Gen 3:12 "The woman You put here" — Resentment and blaming others\n10) Gen 3:13 "The serpent deceived me" — Making excuses\nHumanity's root problem remains the same from the beginning until today.`
       },
       {
         num: 3,
-        titleKo: `3. 인간의 현주소-절대절망-모든게 다 안되는 상태 (칼빈-전적타락)\n\n우울증, 불안, 초조, 근심, 염려, 무기력감, 노이로제, 불면증, 공항장애, 대인기피증, 자해, 자살, 알콜중독, 마약, 폭력, 인간관계 깨짐, 불평등, 전쟁 등등등\n\n놀랄일이 아니라 이 문제가 우리 후대 모든민족에게 당연히 올수밖에 없다.`,
-        titleEn: `3. The current state of humanity—Absolute despair—A condition where nothing works (Calvin’s concept of "Total depravity").\n\nDepression, anxiety, restlessness, worry, powerlessness, apprehension, neurosis, insomnia, panic disorders, social phobia, self-harm, suicide, alcoholism, drug abuse, violence, broken human relationships, inequality, and war, and so on.\n\nThis should come as no surprise; it is inevitable that this issue will eventually confront future generations and all nations.`
+        titleKo: `3. 인간의 현주소 — 절대절망\n모든 게 다 안 되는 상태가 되어 불안, 초조, 근심, 염려, 노이로제, 우울증, 무기력증, 무능력, 불면증, 대인기피증, 공황장애, 자살, 폭력, 알콜중독, 깨어진 관계, 스트레스 속에서 빠져나올 길을 찾지 못하고 고통 속에 살게 되었다.\n\n[결론]\n창3장 문제는 아담과 하와의 문제가 아니고 바로 지금의 내 문제임을 알고, 오직 예수 그리스도 말고는 이 땅에 그 누구도 나를 하나님 만나게 해줄 수 없음을, 내 죄 문제를 해결할 수 없음을, 사탄의 손에서 나를 빠져나오게 할 수 없음을 믿을 때 절대절망에서 빠져 나오게 된다.`,
+        titleEn: `3. The Current State of Humanity — Absolute Despair\nWe fell into a state where nothing works—living in suffering without a way out amidst anxiety, restlessness, worry, neurosis, depression, helplessness, powerlessness, insomnia, social phobia, panic disorder, suicide, violence, alcoholism, broken relationships, and stress.\n\n[Conclusion]\nWhen we realize that the Genesis 3 problem is not just Adam and Eve's problem, but my own problem right now—and believe that no one on earth except Jesus Christ alone can bring me to God, solve my sin problem, and free me from Satan's hand—we escape from absolute despair.`
       }
     ]
   };
@@ -5640,66 +5640,70 @@ function getOriginalSinHtml() {
       </div>
     </div>
 
-    <!-- Page 2 (Korean Message: 1. 근본문제, 2. 찾아온 문제, 3. 인간의 현주소) -->
-    <div class="word-doc-sheet" style="color: #111827; font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.8; margin-bottom: 2rem; position: relative;">
-      <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid #e2e8f0; padding-bottom: 0.6rem; margin-bottom: 1.5rem;">
-        <span style="font-size: 0.95rem; font-weight: 700; color: #475569;">원죄 (Original Sin) — 메시지 요약</span>
-        <span style="font-size: 0.8rem; color: #94a3b8; font-weight: 600;">Page 2 / 5</span>
+    <!-- Page 2 (Korean Message: 서론, 1. 근원적 문제, 2. 창 3장 문제, 3. 절대절망 & 결론) -->
+    <div class="word-doc-sheet" style="color: #111827; font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.78; margin-bottom: 2rem; position: relative;">
+      <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #0284c7; padding-bottom: 0.6rem; margin-bottom: 1.3rem;">
+        <span style="font-size: 1.15rem; font-weight: 800; color: #111827;">2. 원죄 — 절대절망에 빠진 나 (창 3장)</span>
+        <span style="font-size: 0.8rem; color: #0284c7; font-weight: 700;">Page 2 / 5 (Korean)</span>
       </div>
 
-      <div style="margin-bottom: 1.8rem;">
-        <div style="font-size: 1.12rem; font-weight: 800; color: #111827; margin-bottom: 0.8rem;">
-          1. 모든 인간의 근본문제
-        </div>
-        <div style="font-size: 1.02rem; color: #1f2937; padding-left: 0.8rem; line-height: 1.8;">
-          <p style="margin-bottom: 0.4rem;"><strong>1) 하나님 떠남</strong></p>
-          <p style="margin-bottom: 0.4rem;"><strong>2) 죄</strong>-하나님 떠나 있는게 죄, 죄를 지을수 밖에 없는 상태</p>
-          <p style="margin-bottom: 0.4rem;"><strong>3) 사탄</strong>- 마귀위 종, 운명팔자에서 빠져 나올수 없게 됨</p>
-        </div>
+      <div style="background: #fef9c3; border-left: 4px solid #eab308; border-radius: 6px; padding: 0.85rem 1.05rem; margin-bottom: 1.4rem; font-size: 1.02rem; font-weight: 700; color: #0f172a; line-height: 1.78;">
+        <p style="margin-bottom: 0.5rem;">하나님의 무한한 능력을 누리며 모든 것을 만족하고 모든 것을 다스릴 수 있었던 나였는데 왜 절대절망에 빠져 있는가? 왜 모든 것을 그렇게 비관적으로 보는가라고 질문할 수 있다. 비관적으로 보는 게 아니라 영적인 사실이다.</p>
+        <p style="margin: 0;"><strong>왜 절대절망 속에 빠진 것일까?</strong> 하나님이 먹지 말라 하신 선악과는 하나님의 명령에 대한 신뢰, 곧 믿음의 상징이다. 하나님이 치사하게 과일 하나 따 먹었다고 모든 인간을 이 처절한 멸망 속에 던져 넣으신 게 아니다. 아담과 하와가 불신앙해서 창세기 3장 문제가 이 땅에 찾아온 것이다. 불신앙은 신뢰하지 않는다는 말이다. 부부관계, 인간관계, 사업관계, 이 땅의 모든 관계는 신뢰로 이루어진다. 신뢰가 무너지면 관계는 깨어지는 것이다. 인간이 사탄의 말을 신뢰하고 하나님의 말씀을 버림으로 신뢰가 깨어지면서 하나님과 헤어지게 된 것이다. 놀랍게도 깨어진 관계가 회복되는 길도 오직 하나, 예수님을 믿는 것 곧 신뢰함으로 하나님을 다시 만나 관계가 회복되는 것이다.</p>
       </div>
 
-      <div style="margin-bottom: 1.8rem;">
-        <div style="font-size: 1.12rem; font-weight: 800; color: #111827; margin-bottom: 0.8rem;">
-          2. 그래서 찾아온 문제
+      <div style="margin-bottom: 1.5rem;">
+        <div style="font-size: 1.12rem; font-weight: 800; color: #111827; margin-bottom: 0.6rem;">
+          1. 한 사람도 예외없이 모든 인간은 근원적인 문제를 가지게 됐다.
         </div>
-        <div style="font-size: 1.02rem; color: #1f2937; padding-left: 0.8rem; line-height: 1.85;">
-          <p style="margin-bottom: 0.45rem;"><mark class="pdf-highlight">하나님과 같이 되어</mark>-자기가 신이 되고 싶은-뉴에이지 사상 -하나님 없이 인간 스스로 신이 될수 있다는 사상</p>
-          <p style="margin-bottom: 0.45rem;"><mark class="pdf-highlight">선악을</mark>-판단, 정죄</p>
-          <p style="margin-bottom: 0.45rem;"><mark class="pdf-highlight">눈이 밝아져</mark>-영적 눈 닫히고 육신의 눈 열림</p>
-          <p style="margin-bottom: 0.45rem;"><mark class="pdf-highlight">벗은 줄을 알고</mark>-수치심</p>
-          <p style="margin-bottom: 0.45rem;"><mark class="pdf-highlight">무화과나무 잎을 엮어 치마</mark>-포장,율법,윤리,도덕,착함, 진실함</p>
-          <p style="margin-bottom: 0.45rem;"><mark class="pdf-highlight">낯을 피하여</mark>-어리석음</p>
-          <p style="margin-bottom: 0.45rem;"><mark class="pdf-highlight">숨은지라</mark>-죄의식</p>
-          <p style="margin-bottom: 0.45rem;"><mark class="pdf-highlight">두려워하여</mark>-걱정,염려,두려움</p>
-          <p style="margin-bottom: 0.45rem;"><mark class="pdf-highlight">하나님이 주셔서</mark>-원망</p>
-          <p style="margin-bottom: 0.45rem;"><mark class="pdf-highlight">꾀므로</mark>-핑계</p>
+        <div style="font-size: 1.02rem; font-weight: 700; color: #1f2937; padding-left: 0.8rem; line-height: 1.8;">
+          <p style="margin-bottom: 0.35rem;"><strong>1) 하나님 떠남 (창 3:1-6)</strong></p>
+          <p style="margin-bottom: 0.35rem;"><strong>2) 죄 (롬 3:10, 23)</strong> — 죄를 안 짓고 살 수 없는 상태가 됨</p>
+          <p style="margin-bottom: 0.35rem;"><strong>3) 사탄 (요 8:44)</strong> — 사탄이 영혼의 아비가 되어 아무리 몸부림쳐도 빠져 나올 수 없게 됨</p>
         </div>
       </div>
 
-      <div>
-        <div style="font-size: 1.12rem; font-weight: 800; color: #111827; margin-bottom: 0.8rem;">
-          3. 인간의 현주소-<mark class="pdf-highlight">절대절망</mark>-모든게 다 안되는 상태 (칼빈-<mark class="pdf-highlight">전적타락</mark>)
+      <div style="margin-bottom: 1.5rem;">
+        <div style="font-size: 1.12rem; font-weight: 800; color: #111827; margin-bottom: 0.6rem;">
+          2. 창 3장 문제가 무엇인가?
+        </div>
+        <div style="font-size: 1.02rem; font-weight: 700; color: #1f2937; padding-left: 0.8rem; line-height: 1.8;">
+          <p style="margin-bottom: 0.35rem;">1) 창 3:5 <mark class="pdf-highlight">하나님과 같이 되어</mark> — 자기가 신이 되고 싶은 (New Age 근본 사상: 하나님 없이 인간 스스로 신이 될 수 있다는 사상)</p>
+          <p style="margin-bottom: 0.35rem;">2) 창 3:5 <mark class="pdf-highlight">선악을</mark> — 판단, 정죄</p>
+          <p style="margin-bottom: 0.35rem;">3) 창 3:7 <mark class="pdf-highlight">눈이 밝아져</mark> — 영적 눈이 닫히고 육신의 눈 열림</p>
+          <p style="margin-bottom: 0.35rem;">4) 창 3:7 <mark class="pdf-highlight">벗은 줄을 알고</mark> — 수치심</p>
+          <p style="margin-bottom: 0.35rem;">5) 창 3:7 <mark class="pdf-highlight">무화과나무 잎을 엮어 치마</mark> — 포장, 율법, 윤리, 도덕, 착함, 진실</p>
+          <p style="margin-bottom: 0.35rem;">6) 창 3:8 <mark class="pdf-highlight">낯을 피하여</mark> — 하나님의 낯을 피할 수 있을 거라는 어리석음</p>
+          <p style="margin-bottom: 0.35rem;">7) 창 3:8 <mark class="pdf-highlight">숨은지라</mark> — 죄의식</p>
+          <p style="margin-bottom: 0.35rem;">8) 창 3:10 <mark class="pdf-highlight">두려워하여</mark> — 걱정, 염려, 두려움</p>
+          <p style="margin-bottom: 0.35rem;">9) 창 3:12 <mark class="pdf-highlight">하나님이 주셔서</mark> — 원망</p>
+          <p style="margin-bottom: 0.35rem;">10) 창 3:13 <mark class="pdf-highlight">뱀이 나를 꾀므로</mark> — 핑계</p>
+          <p style="margin-top: 0.45rem; color: #0369a1;">인간의 근원적인 문제는 처음부터 지금까지 동일하다.</p>
+        </div>
+      </div>
+
+      <div style="background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 1rem 1.2rem;">
+        <div style="font-size: 1.12rem; font-weight: 800; color: #111827; margin-bottom: 0.55rem;">
+          3. 인간의 현주소 — <mark class="pdf-highlight">절대절망</mark>
+        </div>
+        <div style="font-size: 1.02rem; font-weight: 700; color: #1f2937; line-height: 1.8;">
+          <p style="margin-bottom: 0.6rem;">모든 게 다 안 되는 상태가 돼 버렸다. 그래서 불안, 초조, 근심, 염려, 노이로제, 우울증, 무기력증, 무능력, 불면증, 대인기피증, 공황장애, 자살, 폭력, 알콜중독, 깨어진 관계, 스트레스 속에서 빠져나올 길을 찾지 못하고 고통 속에 살게 되어 버렸다.</p>
+          <p style="font-weight: 800; color: #b91c1c; margin: 0;"><mark class="pdf-highlight">창 3장 문제는 아담과 하와의 문제가 아니고 바로 지금의 내 문제임을 알고, 오직 예수 그리스도 말고는 이 땅에 그 누구도 나를 하나님 만나게 해줄 수 없음을, 내 죄 문제를 해결할 수 없음을, 사탄의 손에서 나를 빠져나오게 할 수 없음을 믿을 때 절대절망에서 빠져 나오게 된다.</mark></p>
         </div>
       </div>
     </div>
 
-    <!-- Page 3 (Korean Conclusion & English Scripture Genesis 3:1-9) -->
+    <!-- Page 3 (English Scripture Genesis 3:1-9) -->
     <div class="word-doc-sheet" style="color: #111827; font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.8; margin-bottom: 2rem; position: relative;">
       <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid #e2e8f0; padding-bottom: 0.6rem; margin-bottom: 1.5rem;">
-        <span style="font-size: 0.95rem; font-weight: 700; color: #475569;">결론 및 English Scripture (Genesis 3:1-9)</span>
+        <span style="font-size: 0.95rem; font-weight: 700; color: #475569;">English Scripture (Genesis 3:1-9)</span>
         <span style="font-size: 0.8rem; color: #94a3b8; font-weight: 600;">Page 3 / 5</span>
       </div>
 
-      <div style="margin-bottom: 2.2rem; font-size: 1.02rem; color: #1f2937; line-height: 1.85;">
-        <p style="margin-bottom: 0.6rem;">우울증, 불안, 초조, 근심, 염려, 무기력감, 노이로제, 불면증, 공항장애, 대인기피증,<br>
-        자해, 자살, 알콜중독, 마약, 폭력, 인간관계 깨짐, 불평등, 전쟁 등등등</p>
-        <p style="font-weight: 700; color: #b91c1c;"><mark class="pdf-highlight">놀랄일이 아니라 이 문제가 우리 후대 모든민족에게 당연히 올수밖에 없다.</mark></p>
-      </div>
-
       <!-- English Section begins with 1:1 font size & bold weight as per GEMINI.md -->
-      <div style="border-top: 2px dashed #cbd5e1; padding-top: 1.5rem;">
+      <div>
         <h1 style="font-size: 1.35rem; font-weight: 800; color: #111827; margin: 0 0 1rem 0; letter-spacing: -0.01em; font-style: normal;">
-          Original Sin
+          Original Sin — Myself Fallen into Absolute Despair (Genesis 3)
         </h1>
         <div style="font-size: 1.08rem; font-weight: 700; color: #111827; margin-bottom: 1.5rem; font-style: normal;">
           Scripture (Genesis 3:1-14)
@@ -5719,68 +5723,71 @@ function getOriginalSinHtml() {
       </div>
     </div>
 
-    <!-- Page 4 (English Scripture Genesis 3:10-14 & English Points 1, 2) -->
-    <div class="word-doc-sheet" style="color: #111827; font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.8; margin-bottom: 2rem; position: relative;">
+    <!-- Page 4 (English Scripture Genesis 3:10-14 & English Intro + Point 1) -->
+    <div class="word-doc-sheet" style="color: #111827; font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.8; margin-bottom: 2rem; position: relative; font-style: normal;">
       <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid #e2e8f0; padding-bottom: 0.6rem; margin-bottom: 1.5rem;">
         <span style="font-size: 0.95rem; font-weight: 700; color: #475569; font-style: normal;">English Scripture (Genesis 3:10-14) &amp; Message</span>
         <span style="font-size: 0.8rem; color: #94a3b8; font-weight: 600;">Page 4 / 5</span>
       </div>
 
-      <div style="font-size: 1.02rem; color: #1f2937; line-height: 1.85; font-style: normal; margin-bottom: 2rem;">
-        <p style="margin-bottom: 0.8rem;"><strong>10</strong> He answered, “I heard you in the garden, and <mark class="pdf-highlight">I was afraid</mark> because I was naked; so I hid.”</p>
-        <p style="margin-bottom: 0.8rem;"><strong>11</strong> And he said, “Who told you that you were naked? Have you eaten from the tree that I commanded you not to eat from?”</p>
-        <p style="margin-bottom: 0.8rem;"><strong>12</strong> Adam... He replied, "<mark class="pdf-highlight">The woman You put here</mark> with me—she gave me some fruit from the tree, and I ate it."</p>
-        <p style="margin-bottom: 0.8rem;"><strong>13</strong> The Lord God said to the woman, "What is this you have done?" The woman said, "<mark class="pdf-highlight">The serpent deceived me</mark>, and I ate."</p>
-        <p style="margin-bottom: 0.8rem;"><strong>14</strong> The Lord God said to the serpent, "Because you have done this, cursed are you above all livestock and all wild animals! You will crawl on your belly and you will eat dust all the days of your life."</p>
+      <div style="font-size: 1.02rem; color: #1f2937; line-height: 1.85; font-style: normal; margin-bottom: 1.6rem;">
+        <p style="margin-bottom: 0.7rem;"><strong>10</strong> He answered, “I heard you in the garden, and <mark class="pdf-highlight">I was afraid</mark> because I was naked; so I hid.”</p>
+        <p style="margin-bottom: 0.7rem;"><strong>11</strong> And he said, “Who told you that you were naked? Have you eaten from the tree that I commanded you not to eat from?”</p>
+        <p style="margin-bottom: 0.7rem;"><strong>12</strong> Adam... He replied, "<mark class="pdf-highlight">The woman You put here</mark> with me—she gave me some fruit from the tree, and I ate it."</p>
+        <p style="margin-bottom: 0.7rem;"><strong>13</strong> The Lord God said to the woman, "What is this you have done?" The woman said, "<mark class="pdf-highlight">The serpent deceived me</mark>, and I ate."</p>
+        <p style="margin-bottom: 0.7rem;"><strong>14</strong> The Lord God said to the serpent, "Because you have done this, cursed are you above all livestock and all wild animals! You will crawl on your belly and you will eat dust all the days of your life."</p>
       </div>
 
-      <div style="margin-bottom: 1.8rem; font-style: normal;">
-        <div style="font-size: 1.12rem; font-weight: 800; color: #111827; margin-bottom: 0.8rem; font-style: normal;">
-          1. The fundamental problem of all humanity
-        </div>
-        <div style="font-size: 1.02rem; color: #1f2937; padding-left: 0.8rem; line-height: 1.8; font-style: normal;">
-          <p style="margin-bottom: 0.4rem;"><strong>1) Separation from God</strong></p>
-          <p style="margin-bottom: 0.4rem;"><strong>2) Sin</strong>—Being apart from God is sin; a state in which one cannot help but commit sins.</p>
-          <p style="margin-bottom: 0.4rem;"><strong>3) Satan</strong>—Becoming a slave to the devil, trapped in a destiny or fate from which one cannot escape.</p>
-        </div>
+      <div style="background: #fef9c3; border-left: 4px solid #eab308; border-radius: 6px; padding: 0.85rem 1.05rem; margin-bottom: 1.5rem; font-size: 1.02rem; font-weight: 700; color: #0f172a; line-height: 1.78; font-style: normal;">
+        <p style="margin-bottom: 0.5rem;">I was created to enjoy God's infinite power, be satisfied with everything, and rule over all things—so why am I in absolute despair? Someone might ask, "Why do you view everything so pessimistically?" It is not pessimism; it is a spiritual fact.</p>
+        <p style="margin: 0;"><strong>Why did we fall into absolute despair?</strong> The forbidden fruit symbolized trust—faith—in God's command. God did not pettily cast all humanity into ruin just because they ate a piece of fruit. The Genesis 3 problem entered this earth through Adam and Eve's unbelief. Unbelief means failing to trust. Every relationship on earth—marriage, human relationships, business—is built on trust. When trust collapses, the relationship breaks. Humanity trusted Satan's words and forsook God's Word, breaking trust and separating from God. Remarkably, the only way this broken relationship can be restored is also through one way: believing in Jesus—trusting Him to meet God again and restore our relationship.</p>
       </div>
 
-      <div style="font-style: normal;">
-        <div style="font-size: 1.12rem; font-weight: 800; color: #111827; margin-bottom: 0.8rem; font-style: normal;">
-          2. The problems that ensued
+      <div style="margin-bottom: 1.2rem; font-style: normal;">
+        <div style="font-size: 1.12rem; font-weight: 800; color: #111827; margin-bottom: 0.6rem; font-style: normal;">
+          1. Without exception, every human being came to have a fundamental problem.
         </div>
-        <div style="font-size: 1.02rem; color: #1f2937; padding-left: 0.8rem; line-height: 1.85; font-style: normal;">
-          <p style="margin-bottom: 0.45rem;">"<mark class="pdf-highlight">To become like God</mark>"—The desire to be one's own god (New Age ideology)—The belief that humans can become gods on their own, without God.</p>
-          <p style="margin-bottom: 0.45rem;">"<mark class="pdf-highlight">Knowledge of good and evil</mark>"—judging and condemning.</p>
-          <p style="margin-bottom: 0.45rem;">"<mark class="pdf-highlight">Their eyes were opened</mark>"—spiritual eyes closed, while physical (fleshly) eyes opened.</p>
-          <p style="margin-bottom: 0.45rem;">"<mark class="pdf-highlight">Realized they were naked</mark>"—shame</p>
+        <div style="font-size: 1.02rem; font-weight: 700; color: #1f2937; padding-left: 0.8rem; line-height: 1.8; font-style: normal;">
+          <p style="margin-bottom: 0.35rem;"><strong>1) Separation from God (Genesis 3:1-6)</strong></p>
+          <p style="margin-bottom: 0.35rem;"><strong>2) Sin (Romans 3:10, 23)</strong> — A state in which no one can live without sinning.</p>
+          <p style="margin-bottom: 0.35rem;"><strong>3) Satan (John 8:44)</strong> — Satan became the father of our soul; no matter how hard we struggle, we cannot escape.</p>
         </div>
       </div>
     </div>
 
-    <!-- Page 5 (English Point 2 cont., Point 3 & Conclusion) -->
-    <div class="word-doc-sheet" style="color: #111827; font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.8; position: relative;">
+    <!-- Page 5 (English Point 2, Point 3 & Conclusion) -->
+    <div class="word-doc-sheet" style="color: #111827; font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.8; position: relative; font-style: normal;">
       <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid #e2e8f0; padding-bottom: 0.6rem; margin-bottom: 1.5rem;">
-        <span style="font-size: 0.95rem; font-weight: 700; color: #475569; font-style: normal;">English Message (Point 2 cont., Point 3 Conclusion)</span>
+        <span style="font-size: 0.95rem; font-weight: 700; color: #475569; font-style: normal;">English Message (Points 2 &amp; 3, Conclusion)</span>
         <span style="font-size: 0.8rem; color: #94a3b8; font-weight: 600;">Page 5 / 5</span>
       </div>
 
-      <div style="margin-bottom: 2rem; font-size: 1.02rem; color: #1f2937; padding-left: 0.8rem; line-height: 1.85; font-style: normal;">
-        <p style="margin-bottom: 0.45rem;">"<mark class="pdf-highlight">Sewed fig leaves together to make coverings</mark>"—covering up through legalism, ethics, morality, "goodness," or sincerity.</p>
-        <p style="margin-bottom: 0.45rem;">"<mark class="pdf-highlight">Hid from His presence</mark>"—foolishness.</p>
-        <p style="margin-bottom: 0.45rem;">"<mark class="pdf-highlight">Hid themselves</mark>"—a sense of guilt.</p>
-        <p style="margin-bottom: 0.45rem;">"<mark class="pdf-highlight">Were afraid</mark>"—worry, anxiety, and fear.</p>
-        <p style="margin-bottom: 0.45rem;">"<mark class="pdf-highlight">The woman You put here</mark>"—resentment/blaming others.</p>
-        <p style="margin-bottom: 0.45rem;">"<mark class="pdf-highlight">The Serpent Deceived me</mark>"—making excuses.</p>
+      <div style="margin-bottom: 1.6rem; font-style: normal;">
+        <div style="font-size: 1.12rem; font-weight: 800; color: #111827; margin-bottom: 0.6rem; font-style: normal;">
+          2. What Is the Genesis 3 Problem?
+        </div>
+        <div style="font-size: 1.02rem; font-weight: 700; color: #1f2937; padding-left: 0.8rem; line-height: 1.8; font-style: normal;">
+          <p style="margin-bottom: 0.35rem;">1) Gen 3:5 "<mark class="pdf-highlight">To become like God</mark>" — Wanting to be one's own god (New Age root ideology: humans can become gods without God).</p>
+          <p style="margin-bottom: 0.35rem;">2) Gen 3:5 "<mark class="pdf-highlight">Knowing good and evil</mark>" — Judging and condemning.</p>
+          <p style="margin-bottom: 0.35rem;">3) Gen 3:7 "<mark class="pdf-highlight">Their eyes were opened</mark>" — Spiritual eyes closed, physical eyes opened.</p>
+          <p style="margin-bottom: 0.35rem;">4) Gen 3:7 "<mark class="pdf-highlight">Realized they were naked</mark>" — Shame.</p>
+          <p style="margin-bottom: 0.35rem;">5) Gen 3:7 "<mark class="pdf-highlight">Sewed fig leaves together</mark>" — Covering up, legalism, ethics, morality, goodness, sincerity.</p>
+          <p style="margin-bottom: 0.35rem;">6) Gen 3:8 "<mark class="pdf-highlight">Hid from His presence</mark>" — The foolishness of thinking one can hide from God.</p>
+          <p style="margin-bottom: 0.35rem;">7) Gen 3:8 "<mark class="pdf-highlight">They hid</mark>" — A sense of guilt.</p>
+          <p style="margin-bottom: 0.35rem;">8) Gen 3:10 "<mark class="pdf-highlight">I was afraid</mark>" — Worry, anxiety, and fear.</p>
+          <p style="margin-bottom: 0.35rem;">9) Gen 3:12 "<mark class="pdf-highlight">The woman You put here</mark>" — Resentment and blaming others.</p>
+          <p style="margin-bottom: 0.35rem;">10) Gen 3:13 "<mark class="pdf-highlight">The serpent deceived me</mark>" — Making excuses.</p>
+          <p style="margin-top: 0.45rem; color: #0369a1; font-style: normal;">Humanity's root problem remains the same from the beginning until today.</p>
+        </div>
       </div>
 
-      <div style="margin-bottom: 1.8rem; font-style: normal;">
-        <div style="font-size: 1.12rem; font-weight: 800; color: #111827; margin-bottom: 0.8rem; font-style: normal;">
-          3. The current state of humanity—<mark class="pdf-highlight">Absolute despair</mark>—A condition where nothing works (Calvin’s concept of "<mark class="pdf-highlight">Total depravity</mark>").
+      <div style="background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 1rem 1.2rem; font-style: normal;">
+        <div style="font-size: 1.12rem; font-weight: 800; color: #111827; margin-bottom: 0.55rem; font-style: normal;">
+          3. The Current State of Humanity — <mark class="pdf-highlight">Absolute Despair</mark>
         </div>
-        <div style="font-size: 1.02rem; color: #1f2937; padding-left: 0.8rem; line-height: 1.85; font-style: normal;">
-          <p style="margin-bottom: 0.8rem;">Depression, anxiety, restlessness, worry, powerlessness, apprehension, neurosis, insomnia, panic disorders, social phobia, self-harm, suicide, alcoholism, drug abuse, violence, broken human relationships, inequality, and war, and so on.</p>
-          <p style="font-weight: 700; color: #b91c1c; font-style: normal;"><mark class="pdf-highlight">This should come as no surprise; it is inevitable that this issue will eventually confront future generations and all nations.</mark></p>
+        <div style="font-size: 1.02rem; font-weight: 700; color: #1f2937; line-height: 1.8; font-style: normal;">
+          <p style="margin-bottom: 0.65rem;">We fell into a state where nothing works—living in suffering without a way out amidst anxiety, restlessness, worry, neurosis, depression, helplessness, powerlessness, insomnia, social phobia, panic disorder, suicide, violence, alcoholism, broken relationships, and stress.</p>
+          <p style="font-weight: 800; color: #b91c1c; font-style: normal; margin: 0;"><mark class="pdf-highlight">When we realize that the Genesis 3 problem is not just Adam and Eve's problem, but my own problem right now—and believe that no one on earth except Jesus Christ alone can bring me to God, solve my sin problem, and free me from Satan's hand—we escape from absolute despair.</mark></p>
         </div>
       </div>
     </div>
