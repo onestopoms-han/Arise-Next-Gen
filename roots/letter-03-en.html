@@ -209,6 +209,44 @@
       z-index: 100;
     }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+    .video-card {
+      margin-top: 30px;
+      padding: 20px 18px 18px;
+      background: #f3ede1;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .video-label {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 12px;
+      letter-spacing: 0.01em;
+    }
+
+    .video-card video {
+      width: 100%;
+      max-width: 310px;
+      aspect-ratio: 9 / 16;
+      border-radius: 8px;
+      background: #0f1422;
+      box-shadow: 0 10px 26px rgba(45, 36, 22, 0.14);
+      display: block;
+      margin: 0 auto;
+    }
+
+    .video-dl {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
     @media (max-width: 480px) {
       .body { padding: 6px 24px 30px; }
       h1 { font-size: 25px; }
@@ -245,6 +283,13 @@
       <p>To rescue humanity from absolute despair, God had an animal slain to shed its blood in place of our sin, and covered our shame with garments of skin. In the very same way, Jesus the Lamb of God died and shed His blood on the cross—covering the shame of our sin with the garment of His blood.</p>
       <p>Scripture says that being separated from God is itself sin, so no one can live without sinning. No human being can bear the curse that comes from sin. Countless people cry out, &quot;Why me?&quot; We are all sinners, and even when we perish and fail under that sin, there is nothing we can do on our own (Rom 6:23). That is why the Offspring of the Woman—Christ—had to come.</p>
       <p class="conclusion"><span class="hi">Only through Christ can we meet God and be freed from sin, from the curse, and from the grip of Satan.</span></p>
+      <div class="video-card">
+        <div class="video-label">Watch &amp; Meditate · English Audio + Subtitles</div>
+        <video controls playsinline preload="metadata" poster="images/letter_ep3_watercolor.jpg">
+          <source src="videos/roots_03_en.mp4" type="video/mp4" />
+        </video>
+        <a class="video-dl" href="videos/roots_03_en.mp4" download="03_First_Gospel_EN.mp4">Download Video (.mp4)</a>
+      </div>
       <hr class="divider" />
       <div class="sign">
         If this letter stayed with you, quietly pass it on to someone on your heart.<br />

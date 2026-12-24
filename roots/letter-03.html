@@ -207,6 +207,44 @@
       z-index: 100;
     }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+    .video-card {
+      margin-top: 30px;
+      padding: 20px 18px 18px;
+      background: #f3ede1;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .video-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 12px;
+      letter-spacing: -0.01em;
+    }
+
+    .video-card video {
+      width: 100%;
+      max-width: 310px;
+      aspect-ratio: 9 / 16;
+      border-radius: 8px;
+      background: #0f1422;
+      box-shadow: 0 10px 26px rgba(45, 36, 22, 0.14);
+      display: block;
+      margin: 0 auto;
+    }
+
+    .video-dl {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
     @media (max-width: 480px) {
       .body { padding: 6px 24px 30px; }
       h1 { font-size: 25px; }
@@ -243,6 +281,13 @@
       <p>하나님은 인간을 절대 절망에서 건져내시기 위해 우리 죄 대신 짐승을 죽여 피 흘리게 했고, 그 짐승의 가죽옷으로 우리의 수치를 가려 주신 것처럼, 어린양 예수께서 십자가에서 죽으셔서 피 흘려주셨고 그 피의 옷으로 우리 죄의 수치를 가려주신 것이다.</p>
       <p>성경은 하나님 떠나 있는 상태 자체가 죄라서 그 누구도 죄를 짓지 않고 살 사람이 없다고 말한다. 죄로 오는 저주는 어느 누구도 감당할 수 없다. 많은 사람이 절규한다. &quot;왜 하필이면 나냐고?&quot; 우리는 모두 죄인이고, 그 죄로 다 죽고 실패해도 우리가 할 수 있는 건 없다(롬 6:23). 그래서 여인의 후손(그리스도)이 오셔야 했다.</p>
       <p class="conclusion"><span class="hi">오직 그리스도를 통해서만 하나님을 만나 죄와 저주에서, 또한 사탄의 손에서 빠져나올 수 있다.</span></p>
+      <div class="video-card">
+        <div class="video-label">영상으로 다시 묵상하기 · 한국어 음성 + 자막</div>
+        <video controls playsinline preload="metadata" poster="images/letter_ep3_watercolor.jpg">
+          <source src="videos/roots_03_ko.mp4" type="video/mp4" />
+        </video>
+        <a class="video-dl" href="videos/roots_03_ko.mp4" download="03_원시복음_여인의후손과가죽옷_한국어.mp4">영상 파일 저장 (.mp4)</a>
+      </div>
       <hr class="divider" />
       <div class="sign">
         이 편지가 마음에 남았다면, 생각나는 분에게 조용히 건네주세요.<br />

@@ -208,6 +208,44 @@
       z-index: 100;
     }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+    .video-card {
+      margin-top: 30px;
+      padding: 20px 18px 18px;
+      background: #f3ede1;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .video-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 12px;
+      letter-spacing: -0.01em;
+    }
+
+    .video-card video {
+      width: 100%;
+      max-width: 310px;
+      aspect-ratio: 9 / 16;
+      border-radius: 8px;
+      background: #0f1422;
+      box-shadow: 0 10px 26px rgba(45, 36, 22, 0.14);
+      display: block;
+      margin: 0 auto;
+    }
+
+    .video-dl {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
     @media (max-width: 480px) {
       .body { padding: 6px 24px 30px; }
       h1 { font-size: 25px; }
@@ -253,6 +291,13 @@
       <h2>인간의 현주소 — 절대절망</h2>
       <p>모든 게 다 안 되는 상태가 돼 버렸다. 그래서 불안, 초조, 근심, 염려, 노이로제, 우울증, 무기력증, 무능력, 불면증, 대인기피증, 공황장애, 자살, 폭력, 알코올중독, 깨어진 관계, 스트레스 속에서 빠져나올 길을 찾지 못하고 고통 속에 살게 되어 버렸다.</p>
       <p class="conclusion"><span class="hi">창 3장 문제는 아담과 하와의 문제가 아니고 바로 지금의 내 문제임을 알고, 오직 예수 그리스도 말고는 이 땅에 그 누구도 나를 하나님 만나게 해줄 수 없음을, 내 죄 문제를 해결할 수 없음을, 사탄의 손에서 나를 빠져나오게 할 수 없음을 믿을 때 절대절망에서 빠져나오게 된다.</span></p>
+      <div class="video-card">
+        <div class="video-label">영상으로 다시 묵상하기 · 한국어 음성 + 자막</div>
+        <video controls playsinline preload="metadata" poster="images/letter_original_sin_watercolor.jpg">
+          <source src="videos/roots_02_ko.mp4" type="video/mp4" />
+        </video>
+        <a class="video-dl" href="videos/roots_02_ko.mp4" download="02_원죄_절대절망에빠진나_한국어.mp4">영상 파일 저장 (.mp4)</a>
+      </div>
       <hr class="divider" />
       <div class="sign">
         이 편지가 마음에 남았다면, 생각나는 분에게 조용히 건네주세요.<br />

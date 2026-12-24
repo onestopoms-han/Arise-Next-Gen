@@ -225,6 +225,44 @@
       transform: translateX(-50%) translateY(0);
     }
 
+    .video-card {
+      margin-top: 30px;
+      padding: 20px 18px 18px;
+      background: #f3ede1;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .video-label {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 12px;
+      letter-spacing: 0.01em;
+    }
+
+    .video-card video {
+      width: 100%;
+      max-width: 310px;
+      aspect-ratio: 9 / 16;
+      border-radius: 8px;
+      background: #0f1422;
+      box-shadow: 0 10px 26px rgba(45, 36, 22, 0.14);
+      display: block;
+      margin: 0 auto;
+    }
+
+    .video-dl {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
     @media (max-width: 480px) {
       .body { padding: 6px 24px 30px; }
       h1 { font-size: 25px; }
@@ -282,6 +320,14 @@
         But the moment your soul agrees—<span class="hi">"Yes, I carry the Image of God"</span>—it becomes yours in reality.
         We must find this root blessing first, and help the next generation live in it.
       </p>
+
+      <div class="video-card">
+        <div class="video-label">Watch &amp; Meditate · English Audio + Subtitles</div>
+        <video controls playsinline preload="metadata" poster="images/letter_ep1_watercolor.jpg">
+          <source src="videos/roots_01_en.mp4" type="video/mp4" />
+        </video>
+        <a class="video-dl" href="videos/roots_01_en.mp4" download="01_The_Original_Me_EN.mp4">Download Video (.mp4)</a>
+      </div>
 
       <hr class="divider" />
       <div class="sign">

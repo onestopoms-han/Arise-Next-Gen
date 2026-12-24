@@ -210,6 +210,44 @@
       z-index: 100;
     }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+    .video-card {
+      margin-top: 30px;
+      padding: 20px 18px 18px;
+      background: #f3ede1;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .video-label {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 12px;
+      letter-spacing: 0.01em;
+    }
+
+    .video-card video {
+      width: 100%;
+      max-width: 310px;
+      aspect-ratio: 9 / 16;
+      border-radius: 8px;
+      background: #0f1422;
+      box-shadow: 0 10px 26px rgba(45, 36, 22, 0.14);
+      display: block;
+      margin: 0 auto;
+    }
+
+    .video-dl {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
     @media (max-width: 480px) {
       .body { padding: 6px 24px 30px; }
       h1 { font-size: 25px; }
@@ -255,6 +293,13 @@
       <h2>Humanity&#x27;s Present Reality — Absolute Despair</h2>
       <p>We fell into a state where nothing truly works—trapped in anxiety, restlessness, worry, neurosis, depression, helplessness, insomnia, social withdrawal, panic disorder, suicide, violence, addiction, broken relationships, and endless stress with no way out.</p>
       <p class="conclusion"><span class="hi">When you realize Genesis 3 is not merely Adam and Eve&#x27;s story but your own present problem—and believe that no one on earth except Jesus Christ can bring you back to God, solve your sin, and free you from Satan&#x27;s hand—you finally step out of absolute despair.</span></p>
+      <div class="video-card">
+        <div class="video-label">Watch &amp; Meditate · English Audio + Subtitles</div>
+        <video controls playsinline preload="metadata" poster="images/letter_original_sin_watercolor.jpg">
+          <source src="videos/roots_02_en.mp4" type="video/mp4" />
+        </video>
+        <a class="video-dl" href="videos/roots_02_en.mp4" download="02_Original_Sin_EN.mp4">Download Video (.mp4)</a>
+      </div>
       <hr class="divider" />
       <div class="sign">
         If this letter stayed with you, quietly pass it on to someone on your heart.<br />

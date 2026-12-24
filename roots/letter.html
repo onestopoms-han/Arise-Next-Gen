@@ -227,6 +227,44 @@
       transform: translateX(-50%) translateY(0);
     }
 
+    .video-card {
+      margin-top: 30px;
+      padding: 20px 18px 18px;
+      background: #f3ede1;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .video-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 12px;
+      letter-spacing: -0.01em;
+    }
+
+    .video-card video {
+      width: 100%;
+      max-width: 310px;
+      aspect-ratio: 9 / 16;
+      border-radius: 8px;
+      background: #0f1422;
+      box-shadow: 0 10px 26px rgba(45, 36, 22, 0.14);
+      display: block;
+      margin: 0 auto;
+    }
+
+    .video-dl {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
     @media (max-width: 480px) {
       .body {
         padding: 6px 24px 30px;
@@ -294,6 +332,14 @@
         그러나 <span class="hi">'맞다, 나는 하나님의 형상을 가졌다'</span>라는 영혼의 동의가 일어나면 내 것으로 성취된다.
         우리가 먼저 이 근원적 축복을 찾고, 우리 후대가 이 축복으로 살도록 도와야 한다.
       </p>
+
+      <div class="video-card">
+        <div class="video-label">영상으로 다시 묵상하기 · 한국어 음성 + 자막</div>
+        <video controls playsinline preload="metadata" poster="images/letter_ep1_watercolor.jpg">
+          <source src="videos/roots_01_ko.mp4" type="video/mp4" />
+        </video>
+        <a class="video-dl" href="videos/roots_01_ko.mp4" download="01_하나님이만드신원래의나_한국어.mp4">영상 파일 저장 (.mp4)</a>
+      </div>
 
       <hr class="divider" />
       <div class="sign">
