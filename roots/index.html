@@ -1,837 +1,561 @@
 <!DOCTYPE html>
 <html lang="ko">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
-  <title>성경의 근원을 찾는 묵상 #1 | 하나님이 만드신 원래의 나</title>
-  <meta name="description" content="돈도 권력도 다 가진 사람들이 왜 무너질까? 가짜 행복을 깨고 그리스도 안에서 회복된 하나님의 형상과 빌립보서 4:13의 진짜 만족을 묵상합니다." />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <title>성경이 말하는 근원을 찾아서 | Finding the Biblical Roots — Arise Next-Gen</title>
+  <meta name="description" content="제자사역을 위한 한 장의 편지와 묵상 영상 시리즈 — 하나님이 만드신 원래의 나, 원죄(절대절망), 원시복음(여인의 후손과 가죽옷)." />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="어라이즈 넥스트젠 제자사역" />
-  <meta property="og:title" content="하나님이 만드신 '원래의 나' | 성경의 근원을 찾는 묵상 #1" />
-  <meta property="og:description" content="돈도, 명예도, 권력도 다 가진 사람들이 왜 무너질까요? 가짜 행복 vs 그리스도 안에서 회복된 하나님의 형상 (창 1:27 · 골 1:15 · 빌 4:13)" />
+  <meta property="og:title" content="성경이 말하는 근원을 찾아서 · 한 장의 편지 & 영상" />
+  <meta property="og:description" content="#01 원래의 나 · #02 원죄 · #03 원시복음 — 편지와 한국어/영어 영상을 한눈에 보고 카톡으로 나누세요." />
   <meta property="og:url" content="https://www.arisenextgen.org/roots/" />
-  <meta property="og:image" content="https://www.arisenextgen.org/roots/images/ep1_1.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:image" content="https://www.arisenextgen.org/roots/roots_letter_ep1.png" />
+  <link rel="stylesheet" as="style" crossorigin
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@600;700;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f8f6f1;
-      --surface: #ffffff;
-      --navy: #0f172a;
-      --navy-soft: #1e293b;
-      --gold: #c8962e;
-      --gold-light: #fef3c7;
-      --gold-glow: rgba(200, 150, 46, 0.16);
-      --ink: #1e293b;
-      --muted: #64748b;
-      --line: #e7e2d8;
-      --accent-red: #b91c1c;
-      --accent-green: #15803d;
-      --radius: 20px;
-      --shadow: 0 10px 30px rgba(15, 23, 42, 0.07);
+      --paper: #faf7f0;
+      --paper-outer: #efeae0;
+      --card: #fffdf8;
+      --ink: #191f28;
+      --ink-soft: #4e5968;
+      --muted: #8b95a1;
+      --accent: #c47f17;
+      --accent-soft: #f5ebd6;
+      --line: #e5dfd3;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+
     body {
-      font-family: 'Noto Sans KR', 'Malgun Gothic', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--bg);
+      font-family: 'Pretendard', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--paper-outer);
       color: var(--ink);
-      line-height: 1.75;
+      min-height: 100vh;
+      padding: 18px 14px 56px;
+      line-height: 1.65;
+      letter-spacing: -0.018em;
       -webkit-font-smoothing: antialiased;
-      padding-bottom: 84px;
     }
 
-    /* Reading Progress Bar */
-    .progress-bar {
-      position: fixed;
-      top: 0;
-      left: 0;
-      height: 3.5px;
-      width: 0%;
-      background: linear-gradient(90deg, #d97706, #f59e0b, #fbbf24);
-      z-index: 100;
-      transition: width 0.12s linear;
-    }
-
-    /* Top Brand Bar */
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(15, 23, 42, 0.94);
-      backdrop-filter: blur(10px);
-      color: #fff;
-      padding: 12px 18px;
-      border-bottom: 1px solid rgba(251, 191, 36, 0.22);
-    }
-    .topbar-inner {
-      max-width: 680px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-    .brand {
-      display: flex;
-      flex-direction: column;
-    }
-    .brand-eyebrow {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      color: #fbbf24;
-      text-transform: uppercase;
-    }
-    .brand-title {
-      font-size: 15px;
-      font-weight: 800;
-      color: #f8fafc;
-    }
-    .top-pill {
-      font-size: 11.5px;
-      font-weight: 700;
-      padding: 5px 11px;
-      border-radius: 999px;
-      background: rgba(251, 191, 36, 0.16);
-      color: #fde68a;
-      border: 1px solid rgba(251, 191, 36, 0.35);
-      white-space: nowrap;
-    }
-
-    /* Container */
     .wrap {
+      width: 100%;
       max-width: 680px;
       margin: 0 auto;
-      padding: 18px 16px 40px;
     }
 
-    /* Episode Archive Strip */
-    .ep-strip {
+    .topbar {
       display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      padding: 4px 2px 12px;
-      scrollbar-width: none;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
     }
-    .ep-strip::-webkit-scrollbar { display: none; }
-    .ep-chip {
-      flex: 0 0 auto;
-      padding: 8px 13px;
+
+    .home-link {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink-soft);
+      text-decoration: none;
+      padding: 7px 12px;
       border-radius: 999px;
+      background: rgba(255, 253, 248, 0.85);
+      border: 1px solid var(--line);
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      background: #e7e0d2;
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-soft);
+      font-family: inherit;
       font-size: 12.5px;
       font-weight: 700;
-      border: 1px solid var(--line);
-      background: var(--surface);
-      color: var(--muted);
+      padding: 6px 13px;
+      border-radius: 999px;
       cursor: pointer;
-      transition: all 0.2s ease;
-    }
-    .ep-chip.active {
-      background: var(--navy);
-      color: #fde68a;
-      border-color: var(--navy);
-      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
-    }
-    .ep-chip.soon {
-      opacity: 0.72;
-      border-style: dashed;
     }
 
-    /* Hero Card */
-    .hero {
-      position: relative;
-      border-radius: 26px;
-      overflow: hidden;
-      background: var(--navy);
+    .lang-btn.active {
+      background: var(--ink);
       color: #fff;
-      box-shadow: 0 16px 40px rgba(15, 23, 42, 0.22);
-      margin-bottom: 22px;
     }
-    .hero-img-wrap {
+
+    .hero {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 28px 24px 24px;
+      box-shadow: 0 12px 32px rgba(45, 36, 22, 0.06);
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: 0.03em;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: 27px;
+      font-weight: 800;
+      line-height: 1.3;
+      letter-spacing: -0.03em;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 14.5px;
+      color: var(--ink-soft);
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    .ep-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .ep-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 10px 28px rgba(45, 36, 22, 0.06);
+    }
+
+    .ep-art {
       position: relative;
-      height: 310px;
+      height: 170px;
       overflow: hidden;
     }
-    .hero-img-wrap img {
+
+    .ep-art img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center 25%;
+      object-position: center 38%;
       display: block;
-      filter: brightness(0.84);
     }
-    .hero-img-wrap::after {
+
+    .ep-art::after {
       content: "";
       position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, rgba(15,23,42,0.18) 0%, rgba(15,23,42,0.72) 65%, rgba(15,23,42,1) 100%);
+      left: 0; right: 0; bottom: 0;
+      height: 75px;
+      background: linear-gradient(180deg, rgba(255, 253, 248, 0) 0%, rgba(255, 253, 248, 1) 100%);
     }
-    .hero-badge {
+
+    .ep-badge {
       position: absolute;
-      top: 16px;
-      left: 16px;
-      z-index: 2;
-      background: rgba(15, 23, 42, 0.8);
-      border: 1px solid rgba(251, 191, 36, 0.45);
-      color: #fde68a;
+      top: 12px;
+      left: 14px;
+      background: rgba(25, 31, 40, 0.84);
+      color: #fde047;
       font-size: 12px;
-      font-weight: 700;
-      padding: 6px 12px;
+      font-weight: 800;
+      padding: 5px 11px;
       border-radius: 999px;
-      backdrop-filter: blur(6px);
+      backdrop-filter: blur(4px);
     }
-    .hero-body {
-      padding: 6px 22px 26px;
-      margin-top: -42px;
-      position: relative;
-      z-index: 2;
+
+    .ep-body {
+      padding: 6px 22px 22px;
     }
-    .hero-kicker {
-      color: #fbbf24;
+
+    .ep-title {
+      font-size: 21px;
+      font-weight: 800;
+      line-height: 1.32;
+      margin-bottom: 4px;
+    }
+
+    .ep-ref {
       font-size: 13px;
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-    .hero h1 {
-      font-family: 'Noto Serif KR', serif;
-      font-size: 26px;
-      line-height: 1.35;
-      font-weight: 900;
-      margin-bottom: 12px;
-      letter-spacing: -0.02em;
-    }
-    .hero-sub {
-      font-size: 14.5px;
-      color: #cbd5e1;
-      line-height: 1.65;
-      margin-bottom: 16px;
-    }
-    .verse-bar {
-      background: rgba(255, 255, 255, 0.07);
-      border-left: 3.5px solid #fbbf24;
-      padding: 11px 14px;
-      border-radius: 0 12px 12px 0;
-      font-size: 13.5px;
-      color: #f1f5f9;
-    }
-    .verse-bar strong { color: #fde68a; }
-
-    /* Section Cards */
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 22px 20px;
-      margin-bottom: 18px;
-      box-shadow: var(--shadow);
-    }
-    .step-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 12px;
-      font-weight: 800;
-      color: var(--gold);
-      background: var(--gold-light);
-      padding: 4px 11px;
-      border-radius: 999px;
-      margin-bottom: 10px;
-    }
-    .card h2 {
-      font-family: 'Noto Serif KR', serif;
-      font-size: 20px;
-      line-height: 1.4;
-      color: var(--navy);
-      margin-bottom: 14px;
-      letter-spacing: -0.015em;
-    }
-    .card p {
-      font-size: 15.5px;
-      color: #334155;
-      margin-bottom: 13px;
-    }
-    .card p:last-child { margin-bottom: 0; }
-
-    .scene-img {
-      width: 100%;
-      height: 230px;
-      object-fit: cover;
-      object-position: center 30%;
-      border-radius: 15px;
-      margin: 14px 0 16px;
-      display: block;
-      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.12);
-    }
-
-    /* Callout / Kick Box */
-    .kick-box {
-      background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
-      border: 1px solid rgba(200, 150, 46, 0.35);
-      border-radius: 16px;
-      padding: 16px 17px;
-      margin: 14px 0;
-    }
-    .kick-label {
-      font-size: 12px;
-      font-weight: 900;
-      color: #b45309;
-      margin-bottom: 6px;
-      display: flex;
-      align-items: center;
-      gap: 5px;
-    }
-    .kick-box p {
-      font-size: 15px;
       font-weight: 600;
-      color: #451a03;
-      margin: 0;
-      line-height: 1.65;
-    }
-
-    /* Interactive Myth vs Root Toggle */
-    .myth-grid {
-      display: grid;
-      gap: 12px;
-      margin-top: 12px;
-    }
-    .myth-card {
-      border: 1.5px solid var(--line);
-      border-radius: 16px;
-      overflow: hidden;
-      background: #fcfbf8;
-      transition: border-color 0.2s ease;
-    }
-    .myth-card.open {
-      border-color: var(--gold);
-      background: #fff;
-    }
-    .myth-btn {
-      width: 100%;
-      text-align: left;
-      background: transparent;
-      border: none;
-      padding: 15px 16px;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      font-family: inherit;
-    }
-    .myth-q {
-      font-size: 14.5px;
-      font-weight: 800;
-      color: var(--navy);
-      line-height: 1.45;
-    }
-    .myth-q .x-mark {
-      color: var(--accent-red);
-      margin-right: 4px;
-    }
-    .myth-toggle-pill {
-      flex-shrink: 0;
-      font-size: 11.5px;
-      font-weight: 700;
-      padding: 5px 10px;
-      border-radius: 999px;
-      background: var(--navy);
-      color: #fde68a;
-    }
-    .myth-ans {
-      display: none;
-      padding: 0 16px 16px;
-      border-top: 1px dashed var(--line);
-      padding-top: 13px;
-      font-size: 14.5px;
-      color: #334155;
-      line-height: 1.7;
-    }
-    .myth-card.open .myth-ans { display: block; }
-    .root-badge {
-      display: inline-block;
-      font-size: 11.5px;
-      font-weight: 800;
-      color: var(--accent-green);
-      background: #dcfce7;
-      padding: 2px 8px;
-      border-radius: 6px;
-      margin-bottom: 6px;
-    }
-
-    /* Scripture Highlight Box */
-    .scripture-box {
-      background: var(--navy);
-      color: #f8fafc;
-      border-radius: 18px;
-      padding: 20px 18px;
-      margin: 16px 0;
-      position: relative;
-    }
-    .scripture-box .ref {
-      font-size: 12px;
-      font-weight: 700;
-      color: #fbbf24;
-      margin-bottom: 8px;
-      display: block;
-    }
-    .scripture-box blockquote {
-      font-family: 'Noto Serif KR', serif;
-      font-size: 17px;
-      font-weight: 700;
-      line-height: 1.6;
-      color: #ffffff;
+      color: var(--muted);
       margin-bottom: 10px;
     }
-    .scripture-box .note {
-      font-size: 13.5px;
-      color: #cbd5e1;
-      line-height: 1.65;
-    }
 
-    /* Reflection Inputs */
-    .q-item {
+    .ep-desc {
+      font-size: 14.5px;
+      color: var(--ink-soft);
       margin-bottom: 16px;
     }
-    .q-item:last-of-type { margin-bottom: 8px; }
-    .q-label {
-      display: block;
-      font-size: 14.5px;
-      font-weight: 800;
-      color: var(--navy);
-      margin-bottom: 7px;
-      line-height: 1.5;
-    }
-    .q-num {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 22px;
-      height: 22px;
-      border-radius: 50%;
-      background: var(--navy);
-      color: #fde68a;
-      font-size: 12px;
-      margin-right: 6px;
-      vertical-align: 1px;
-    }
-    textarea.reflect-input {
-      width: 100%;
-      min-height: 76px;
-      padding: 12px 14px;
-      border-radius: 14px;
-      border: 1.5px solid var(--line);
-      background: #fcfbf8;
-      font-family: inherit;
-      font-size: 14.5px;
-      color: var(--ink);
-      line-height: 1.6;
-      resize: vertical;
-      transition: border-color 0.2s ease, background 0.2s ease;
-    }
-    textarea.reflect-input:focus {
-      outline: none;
-      border-color: var(--gold);
-      background: #fff;
-      box-shadow: 0 0 0 3px var(--gold-glow);
-    }
-    .autosave-hint {
-      font-size: 12px;
-      color: var(--muted);
-      margin-top: 6px;
-    }
 
-    /* Prayer Card */
-    .prayer-card {
-      background: linear-gradient(160deg, #0f172a 0%, #1e293b 100%);
-      color: #f8fafc;
-      border-radius: 22px;
-      padding: 24px 20px;
-      margin-bottom: 18px;
-      box-shadow: 0 14px 34px rgba(15, 23, 42, 0.2);
-      border: 1px solid rgba(251, 191, 36, 0.28);
-    }
-    .prayer-card h2 {
-      font-family: 'Noto Serif KR', serif;
-      font-size: 20px;
-      color: #fde68a;
-      margin-bottom: 14px;
-    }
-    .prayer-text {
-      font-family: 'Noto Serif KR', serif;
-      font-size: 16px;
-      line-height: 1.95;
-      color: #f1f5f9;
-      background: rgba(255, 255, 255, 0.05);
-      border-radius: 16px;
-      padding: 18px 16px;
-      margin-bottom: 18px;
-      border: 1px solid rgba(255, 255, 255, 0.09);
-    }
     .btn-row {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 10px;
+      gap: 9px;
     }
+
     .btn {
-      border: none;
-      border-radius: 14px;
-      padding: 14px 12px;
-      font-family: inherit;
-      font-size: 14px;
-      font-weight: 800;
-      cursor: pointer;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 6px;
-      transition: transform 0.12s ease, opacity 0.15s ease, background 0.2s ease;
+      padding: 12px 12px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s ease;
     }
+
     .btn:active { transform: scale(0.98); }
-    .btn-amen {
-      background: linear-gradient(135deg, #f59e0b, #d97706);
-      color: #0f172a;
-    }
-    .btn-amen.done {
-      background: #16a34a;
+
+    .btn-primary {
+      background: var(--ink);
       color: #fff;
     }
-    .btn-copy {
-      background: rgba(255, 255, 255, 0.13);
+
+    .btn-video {
+      background: var(--accent);
       color: #fff;
-      border: 1px solid rgba(255, 255, 255, 0.24);
-    }
-    .btn-copy:hover { background: rgba(255, 255, 255, 0.2); }
-
-    /* Toast */
-    .toast {
-      position: fixed;
-      bottom: 24px;
-      left: 50%;
-      transform: translateX(-50%) translateY(24px);
-      background: var(--navy);
-      color: #fde68a;
-      border: 1px solid rgba(251, 191, 36, 0.45);
-      padding: 12px 18px;
-      border-radius: 999px;
-      font-size: 13.5px;
-      font-weight: 700;
-      opacity: 0;
-      pointer-events: none;
-      transition: all 0.25s ease;
-      z-index: 200;
-      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
-      white-space: nowrap;
-    }
-    .toast.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
     }
 
-    /* Footer */
-    .footer {
-      text-align: center;
-      padding: 14px 10px;
-      color: var(--muted);
-      font-size: 12.5px;
-      line-height: 1.7;
-    }
-    .footer strong { color: var(--navy); }
-    .print-btn {
+    .btn-sub-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
       margin-top: 10px;
-      background: transparent;
-      border: 1px solid var(--line);
-      color: var(--muted);
-      padding: 7px 14px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 700;
+      padding-top: 10px;
+      border-top: 1px dashed var(--line);
+      font-size: 12.5px;
+    }
+
+    .sub-link {
+      color: var(--ink-soft);
+      text-decoration: none;
+      font-weight: 600;
+      background: none;
+      border: none;
+      font-family: inherit;
+      font-size: 12.5px;
       cursor: pointer;
     }
 
-    @media print {
-      .topbar, .ep-strip, .progress-bar, .btn-row, .print-btn, .toast { display: none !important; }
-      body { background: #fff; padding: 0; }
-      .card, .hero, .prayer-card { box-shadow: none; break-inside: avoid; }
-      .myth-ans { display: block !important; }
+    .sub-link:hover { color: var(--accent); text-decoration: underline; }
+
+    .video-box {
+      display: none;
+      margin-top: 16px;
+      padding: 16px;
+      background: #f3ede1;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      text-align: center;
     }
+
+    .video-box.open { display: block; }
+
+    .video-box video {
+      width: 100%;
+      max-width: 300px;
+      aspect-ratio: 9 / 16;
+      border-radius: 8px;
+      background: #0f1422;
+      display: block;
+      margin: 0 auto 10px;
+    }
+
+    .video-direct {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translateX(-50%) translateY(20px);
+      background: rgba(25, 31, 40, 0.94);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 999px;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.22s ease;
+      z-index: 99;
+    }
+
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    [data-lang="en"] .ko-only { display: none; }
+    [data-lang="ko"] .en-only { display: none; }
   </style>
 </head>
-<body>
-  <div class="progress-bar" id="progressBar"></div>
 
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div class="brand">
-        <span class="brand-eyebrow">ARISE NEXT-GEN · 제자사역</span>
-        <span class="brand-title">성경의 근원을 찾는 묵상</span>
+<body data-lang="ko">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="home-link" href="/">← <span class="ko-only">어라이즈 넥스트젠 홈</span><span class="en-only">Arise Next-Gen Home</span></a>
+      <div class="lang-toggle">
+        <button class="lang-btn active" id="btnKo" type="button" onclick="setLang('ko')">한국어</button>
+        <button class="lang-btn" id="btnEn" type="button" onclick="setLang('en')">English</button>
       </div>
-      <span class="top-pill">Solus Christus</span>
     </div>
-  </header>
 
-  <main class="wrap">
-    <!-- Episode Archive Strip -->
-    <nav class="ep-strip" aria-label="묵상 시리즈 목록">
-      <button class="ep-chip active" type="button">#1 하나님이 만드신 원래의 나</button>
-      <button class="ep-chip soon" type="button" onclick="showToast('2편 [예수님은 누구신가?] 곧 업데이트됩니다!')">#2 예수님은 누구신가? (예정)</button>
-      <button class="ep-chip soon" type="button" onclick="showToast('3편 [기도는 떼쓰는 건가요?] 곧 업데이트됩니다!')">#3 어떻게 기도해야 하는가? (예정)</button>
-      <button class="ep-chip soon" type="button" onclick="showToast('4편 [착하게 살면 천국 가나요?] 곧 업데이트됩니다!')">#4 착하게 살면 천국? (예정)</button>
-    </nav>
-
-    <!-- Hero -->
-    <section class="hero">
-      <div class="hero-img-wrap">
-        <span class="hero-badge">성경의 근원을 찾는 묵상 · #1</span>
-        <img src="images/ep1_1.jpg" alt="다 가진 자의 공허함" />
+    <header class="hero">
+      <div class="eyebrow">
+        <span class="ko-only">제자사역 묵상 시리즈 · 한 장의 편지 &amp; 영상</span>
+        <span class="en-only">Discipleship Meditation Series · Letters &amp; Videos</span>
       </div>
-      <div class="hero-body">
-        <div class="hero-kicker">하나님의 형상 (Imago Dei) · 진짜 만족의 비밀</div>
-        <h1>하나님이 만드신<br />'원래의 나'</h1>
-        <p class="hero-sub">
-          <strong>돈도, 명예도, 권력도 다 가진 사람들이 왜 무너질까요?</strong><br />
-          수박 겉핥기식 위로나 자기기만의 가짜 행복 말고,<br />
-          어떤 상황에도 무너지지 않는 성경의 근원적 답을 찾아 누리고 후대에 전합시다.
-        </p>
-        <div class="verse-bar">
-          <strong>핵심 말씀</strong> · 창세기 1:27 · 골로새서 1:15 · 빌립보서 4:12–13
+      <h1>
+        <span class="ko-only">성경이 말하는 근원을 찾아서</span>
+        <span class="en-only">Finding the Biblical Roots</span>
+      </h1>
+      <p>
+        <span class="ko-only">한 장의 편지로 읽고, 2분 영상으로 묵상하며 생각나는 분에게 조용히 건네주세요.</span>
+        <span class="en-only">Read as a quiet one-page letter, watch the short meditation video, and pass it on to someone on your heart.</span>
+      </p>
+    </header>
+
+    <main class="ep-list">
+      <!-- #01 -->
+      <article class="ep-card">
+        <div class="ep-art">
+          <img src="images/letter_ep1_watercolor.jpg" alt="하나님이 만드신 원래의 나" />
+          <span class="ep-badge">#01</span>
         </div>
-      </div>
-    </section>
-
-    <!-- Step 1: The Hook & Diagnosis -->
-    <section class="card">
-      <span class="step-tag">STEP 1 · 뼈 때리는 질문</span>
-      <h2>돈도, 명예도, 권력도 다 가졌는데 왜 무너질까요?</h2>
-      <p>
-        전 세계의 사랑을 받던 마이클 잭슨은 왜 프로포폴과 안정제 중독으로 무너졌을까요?
-        사람들이 부러워하는 천재 지식인들, 세계 최고 부자 일론 머스크도, 미국 대통령 트럼프도
-        왜 여전히 끊임없는 문제와 불만족 속에서 살 수밖에 없을까요?
-      </p>
-      <p>
-        이유는 의외로 단순합니다. <strong>우리는 하나님을 닮아(하나님의 형상), 모든 것이 다 다스려지지 않는 한 만족이 오지 않도록 만들어졌기 때문입니다.</strong>
-      </p>
-      <div class="kick-box">
-        <div class="kick-label">⚡ 오늘의 킥 (Kick) · 가짜 행복에 속지 마세요</div>
-        <p>
-          "나는 아무것도 없어도 행복해!" — 어느 다큐멘터리에서 한 노숙자가 겨울밤 옷에 소변을 보며
-          "지금 이 순간 따뜻해서 너무 행복하다"고 말했습니다.
-          체념과 자기기만으로 스스로를 속이는 건 행복이 아니라 <strong>가짜 행복</strong>입니다.
-        </p>
-      </div>
-      <img class="scene-img" src="images/ep1_2.jpg" alt="가짜 행복과 하나님의 형상 대비" />
-      <p>
-        무한하신 하나님을 담도록 지어진 영혼에 유한한 돈·성공·쾌락을 아무리 쏟아부어도 구멍은 메워지지 않습니다.
-        그렇다고 "그냥 포기하고 살자"고 스스로를 속이는 것도 성경의 답이 아닙니다.
-      </p>
-    </section>
-
-    <!-- Step 2: Interactive Myth vs Root -->
-    <section class="card">
-      <span class="step-tag">STEP 2 · 잘못 배운 신앙 뒤집기</span>
-      <h2>혹시 나도 이렇게 오해하고 있었나요?</h2>
-      <p style="font-size:13.5px; color:var(--muted); margin-bottom:10px;">
-        👇 아래 카드를 눌러 <strong>성경의 근원적 답</strong>을 확인해 보세요.
-      </p>
-
-      <div class="myth-grid">
-        <div class="myth-card">
-          <button class="myth-btn" type="button" onclick="toggleMyth(this)">
-            <span class="myth-q"><span class="x-mark">❌</span> 오해 1. "예수 믿으면 내 소원대로 뭐든지 다 잘 풀린다?" (빌 4:13)</span>
-            <span class="myth-toggle-pill">근원 보기</span>
-          </button>
-          <div class="myth-ans">
-            <span class="root-badge">✔ 성경의 근원</span><br />
-            바울이 <em>"내게 능력 주시는 자 안에서 내가 모든 것을 할 수 있느니라"(빌 4:13)</em>고 쓴 곳은 화려한 성공의 무대가 아니라 <strong>차가운 로마 감옥</strong>이었습니다!
-            이 말씀은 내 욕심이 다 이뤄진다는 뜻이 아니라, <strong>풍부에 처하든 비천에 처하든 어떤 상황에도 흔들리지 않고 다스리는 영혼의 근원적 능력(빌 4:12)</strong>을 말합니다.
+        <div class="ep-body">
+          <h2 class="ep-title">
+            <span class="ko-only">하나님이 만드신 원래의 나</span>
+            <span class="en-only">The Original Me God Created</span>
+          </h2>
+          <div class="ep-ref">
+            <span class="ko-only">창세기 1:27–28 · 시편 23:1 · 빌립보서 4:13</span>
+            <span class="en-only">Genesis 1:27–28 · Psalm 23:1 · Philippians 4:13</span>
+          </div>
+          <p class="ep-desc">
+            <span class="ko-only">세상은 원래 힘든 거라지만 하나님은 "보시기에 좋았더라" 하셨다. 가짜 행복이 아닌 하나님의 형상으로 회복되는 비밀.</span>
+            <span class="en-only">God created the world and called it good. Not self-deceiving fake happiness, but recovering the Image of God in Christ.</span>
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-primary ko-only" href="letter.html">✉️ 편지 읽기</a>
+            <a class="btn btn-primary en-only" href="letter-en.html">✉️ Read Letter</a>
+            <button class="btn btn-video" type="button" onclick="toggleVideo('vid1')">
+              <span class="ko-only">▶ 영상 바로 보기</span>
+              <span class="en-only">▶ Watch Video</span>
+            </button>
+          </div>
+          <div class="btn-sub-row">
+            <a class="sub-link ko-only" href="videos/roots_01_ko.mp4" target="_blank">📱 휴대폰 전체화면 영상</a>
+            <a class="sub-link en-only" href="videos/roots_01_en.mp4" target="_blank">📱 Fullscreen Mobile Video</a>
+            <button class="sub-link" type="button" onclick="copyShare(1)">
+              <span class="ko-only">🔗 카톡 공유 링크 복사</span>
+              <span class="en-only">🔗 Copy Share Link</span>
+            </button>
+          </div>
+          <div class="video-box" id="vid1">
+            <video id="player1" controls playsinline preload="metadata" poster="images/letter_ep1_watercolor.jpg">
+              <source id="src1" src="videos/roots_01_ko.mp4" type="video/mp4" />
+            </video>
+            <a class="video-direct" id="dl1" href="videos/roots_01_ko.mp4" download="01_하나님이만드신원래의나.mp4">
+              <span class="ko-only">영상 파일 저장 (.mp4)</span>
+              <span class="en-only">Download Video (.mp4)</span>
+            </a>
           </div>
         </div>
+      </article>
 
-        <div class="myth-card">
-          <button class="myth-btn" type="button" onclick="toggleMyth(this)">
-            <span class="myth-q"><span class="x-mark">❌</span> 오해 2. "내가 더 노력하고 착하게 살면 하나님의 형상이 회복된다?"</span>
-            <span class="myth-toggle-pill">근원 보기</span>
-          </button>
-          <div class="myth-ans">
-            <span class="root-badge">✔ 성경의 근원 (Solus Christus)</span><br />
-            죄로 산산조각 난 하나님의 형상은 인간의 노력이나 수양으로 결코 고칠 수 없습니다.
-            그래서 <strong>'보이지 아니하는 하나님의 형상' 그 자체이신 예수 그리스도(골 1:15)</strong>께서 친히 이 땅에 오사, 십자가에서 내 죄를 대신 지시고 우리 안에 <strong>원래의 나(하나님의 형상)</strong>를 은혜로 회복시키셨습니다!
+      <!-- #02 -->
+      <article class="ep-card">
+        <div class="ep-art">
+          <img src="images/letter_original_sin_watercolor.jpg" alt="원죄 — 절대절망에 빠진 나" />
+          <span class="ep-badge">#02</span>
+        </div>
+        <div class="ep-body">
+          <h2 class="ep-title">
+            <span class="ko-only">원죄 — 절대절망에 빠진 나</span>
+            <span class="en-only">Original Sin — Fallen Into Absolute Despair</span>
+          </h2>
+          <div class="ep-ref">
+            <span class="ko-only">창세기 3장 · 로마서 3:10, 23 · 요한복음 8:44</span>
+            <span class="en-only">Genesis 3 · Romans 3:10, 23 · John 8:44</span>
+          </div>
+          <p class="ep-desc">
+            <span class="ko-only">과일 하나 때문이 아니라 신뢰가 깨어진 불신앙. 하나님 떠남·죄·사탄의 근원 문제와 창세기 3장의 10가지 현주소.</span>
+            <span class="en-only">Not over a mere fruit, but broken trust. The three universal root problems and humanity's present reality in Genesis 3.</span>
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-primary ko-only" href="letter-02.html">✉️ 편지 읽기</a>
+            <a class="btn btn-primary en-only" href="letter-02-en.html">✉️ Read Letter</a>
+            <button class="btn btn-video" type="button" onclick="toggleVideo('vid2')">
+              <span class="ko-only">▶ 영상 바로 보기</span>
+              <span class="en-only">▶ Watch Video</span>
+            </button>
+          </div>
+          <div class="btn-sub-row">
+            <a class="sub-link ko-only" href="videos/roots_02_ko.mp4" target="_blank">📱 휴대폰 전체화면 영상</a>
+            <a class="sub-link en-only" href="videos/roots_02_en.mp4" target="_blank">📱 Fullscreen Mobile Video</a>
+            <button class="sub-link" type="button" onclick="copyShare(2)">
+              <span class="ko-only">🔗 카톡 공유 링크 복사</span>
+              <span class="en-only">🔗 Copy Share Link</span>
+            </button>
+          </div>
+          <div class="video-box" id="vid2">
+            <video id="player2" controls playsinline preload="metadata" poster="images/letter_original_sin_watercolor.jpg">
+              <source id="src2" src="videos/roots_02_ko.mp4" type="video/mp4" />
+            </video>
+            <a class="video-direct" id="dl2" href="videos/roots_02_ko.mp4" download="02_원죄_절대절망에빠진나.mp4">
+              <span class="ko-only">영상 파일 저장 (.mp4)</span>
+              <span class="en-only">Download Video (.mp4)</span>
+            </a>
           </div>
         </div>
-      </div>
-    </section>
+      </article>
 
-    <!-- Step 3: Christ-Centered Root -->
-    <section class="card">
-      <span class="step-tag">STEP 3 · 그리스도 안에서 회복된 '원래의 나'</span>
-      <h2>"안 되는데요?" — 그래도 성경은 '다 된다'고 말합니다</h2>
-      <img class="scene-img" src="images/ep1_3.jpg" alt="그리스도의 십자가로 회복되는 하나님의 형상" />
-      <p>
-        여기서 말하는 진짜 만족과 행복은 우리 영혼 깊은 곳에 심어 놓으신,
-        <strong>어떤 상황이 와도 결코 무너지지 않는 '하나님의 형상'</strong>이
-        <strong>예수 그리스도 안에서 회복될 때</strong> 찾아오는 <em>"이것만 있으면 됐다!"</em> 하는 영혼의 깊은 안도감입니다.
-      </p>
-
-      <div class="scripture-box">
-        <span class="ref">빌립보서 4장 13절 · 로마 감옥에서 선포한 복음의 비밀</span>
-        <blockquote>"내게 능력 주시는 자 안에서 내가 모든 것을 할 수 있느니라"</blockquote>
-        <div class="note">
-          한마디로 그리스도 안에 있는 우리는 <strong>다 되는 사람들</strong>입니다.
-          내 실력이나 조건이 좋아서가 아니라, <strong>보이지 않는 하나님의 형상 되신 예수 그리스도</strong>께서 내 안에 함께하시며 내 삶을 친히 붙드시고 다스리시기 때문입니다!
+      <!-- #03 -->
+      <article class="ep-card">
+        <div class="ep-art">
+          <img src="images/letter_ep3_watercolor.jpg" alt="원시복음 — 여인의 후손과 가죽옷" />
+          <span class="ep-badge">#03</span>
         </div>
-      </div>
-
-      <img class="scene-img" src="images/ep1_4.jpg" alt="감옥에서도 평안과 기쁨으로 복음을 전하는 바울" />
-      <p>
-        수박 겉핥기식 종교 생활이 아니라, 이 <strong>근원적인 복음의 답</strong>을 우리가 먼저 실제 삶에서 누리고
-        우리의 자녀와 다음 세대(후대)에게 반드시 전달해야 합니다.
-      </p>
-    </section>
-
-    <!-- Step 4: Discipleship Reflection -->
-    <section class="card">
-      <span class="step-tag">STEP 4 · 제자 나눔 & 묵상 기록</span>
-      <h2>오늘 내 영혼에 솔직하게 물어봅시다</h2>
-      <p style="font-size:13.5px; color:var(--muted); margin-bottom:16px;">
-        짧게라도 직접 적어보세요. 작성한 내용은 이 기기에 자동 저장되며, 아래 버튼으로 <strong>카톡에 바로 복사</strong>해서 멘토·소그룹과 나눌 수 있습니다.
-      </p>
-
-      <div class="q-item">
-        <label class="q-label" for="q1"><span class="q-num">1</span>요즘 내가 '이것만 가지면 만족할 텐데' 하며 붙들고 있던 유한한 것(돈, 인정, 성적, 쾌락 등)은 무엇인가요?</label>
-        <textarea class="reflect-input" id="q1" placeholder="솔직하게 한 줄만 적어보세요..."></textarea>
-      </div>
-
-      <div class="q-item">
-        <label class="q-label" for="q2"><span class="q-num">2</span>나는 혹시 '원래 인생은 다 이런 거지' 하며 스스로를 속이는 가짜 행복에 머물러 있진 않았나요?</label>
-        <textarea class="reflect-input" id="q2" placeholder="내 안의 솔직한 마음을 적어보세요..."></textarea>
-      </div>
-
-      <div class="q-item">
-        <label class="q-label" for="q3"><span class="q-num">3</span>오늘 내게 능력 주시는 예수 그리스도 안에서, 내가 가장 먼저 누리고 후대(주변 사람)에게 전하고 싶은 진짜 답은 무엇인가요?</label>
-        <textarea class="reflect-input" id="q3" placeholder="오늘 붙잡을 복음의 한 문장을 적어보세요..."></textarea>
-      </div>
-      <div class="autosave-hint" id="saveHint">💾 입력한 묵상은 자동으로 저장됩니다.</div>
-    </section>
-
-    <!-- Step 5: Prayer -->
-    <section class="prayer-card">
-      <h2>🙏 오늘의 근원 기도</h2>
-      <div class="prayer-text" id="prayerText">
-        하나님 아버지,<br />
-        유한한 세상의 것들로 영혼의 빈자리를 채우려 애쓰며<br />
-        가짜 행복에 속아 살았던 저를 불쌍히 여겨 주소서.<br /><br />
-        보이지 않는 하나님의 형상 그 자체이신 예수 그리스도께서<br />
-        십자가로 저의 깨어진 형상을 회복해 주셨음을 믿습니다.<br /><br />
-        감옥에서도 "내게 능력 주시는 자 안에서 모든 것을 할 수 있다" 외친<br />
-        그 흔들리지 않는 진짜 만족을 오늘 제가 먼저 누리게 하시고,<br />
-        수박 겉핥기가 아닌 이 근원적인 복음의 답을<br />
-        다음 세대와 제자들에게 생생히 전달하는 증인으로 살게 하소서.<br /><br />
-        나의 참된 만족 되시는 예수 그리스도의 이름으로 기도합니다. 아멘.
-      </div>
-
-      <div class="btn-row">
-        <button class="btn btn-amen" id="amenBtn" type="button" onclick="confirmAmen()">🙏 아멘으로 고백하기</button>
-        <button class="btn btn-copy" type="button" onclick="copyForKakao()">💬 카톡 나눔 복사</button>
-      </div>
-    </section>
+        <div class="ep-body">
+          <h2 class="ep-title">
+            <span class="ko-only">원시복음 — 여인의 후손과 가죽옷</span>
+            <span class="en-only">The First Gospel — Offspring &amp; Garments of Skin</span>
+          </h2>
+          <div class="ep-ref">
+            <span class="ko-only">창세기 3:15, 21 · 로마서 3:10, 23 · 로마서 6:23</span>
+            <span class="en-only">Genesis 3:15, 21 · Romans 3:10, 23 · Romans 6:23</span>
+          </div>
+          <p class="ep-desc">
+            <span class="ko-only">왜 다른 종교로는 구원받지 못하는가? 죄 있는 아담의 후손을 건지실 유일한 구원자 여인의 후손과 피의 가죽옷.</span>
+            <span class="en-only">Religion vs. life: why no sinner can save another, the six qualifications of the Offspring of the Woman, and the blood of the Lamb.</span>
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-primary ko-only" href="letter-03.html">✉️ 편지 읽기</a>
+            <a class="btn btn-primary en-only" href="letter-03-en.html">✉️ Read Letter</a>
+            <button class="btn btn-video" type="button" onclick="toggleVideo('vid3')">
+              <span class="ko-only">▶ 영상 바로 보기</span>
+              <span class="en-only">▶ Watch Video</span>
+            </button>
+          </div>
+          <div class="btn-sub-row">
+            <a class="sub-link ko-only" href="videos/roots_03_ko.mp4" target="_blank">📱 휴대폰 전체화면 영상</a>
+            <a class="sub-link en-only" href="videos/roots_03_en.mp4" target="_blank">📱 Fullscreen Mobile Video</a>
+            <button class="sub-link" type="button" onclick="copyShare(3)">
+              <span class="ko-only">🔗 카톡 공유 링크 복사</span>
+              <span class="en-only">🔗 Copy Share Link</span>
+            </button>
+          </div>
+          <div class="video-box" id="vid3">
+            <video id="player3" controls playsinline preload="metadata" poster="images/letter_ep3_watercolor.jpg">
+              <source id="src3" src="videos/roots_03_ko.mp4" type="video/mp4" />
+            </video>
+            <a class="video-direct" id="dl3" href="videos/roots_03_ko.mp4" download="03_원시복음_여인의후손과가죽옷.mp4">
+              <span class="ko-only">영상 파일 저장 (.mp4)</span>
+              <span class="en-only">Download Video (.mp4)</span>
+            </a>
+          </div>
+        </div>
+      </article>
+    </main>
 
     <footer class="footer">
-      <strong>어라이즈 넥스트젠 (Arise Next-Gen) · 제자사역</strong><br />
-      장로교 개혁주의 · 오직 예수 그리스도 (Solus Christus)<br />
-      <button class="print-btn" type="button" onclick="window.print()">🖨️ 1:1 양육·소그룹용 인쇄 / PDF 저장</button>
+      어라이즈 넥스트젠 (Arise Next-Gen) · www.arisenextgen.org
     </footer>
-  </main>
+  </div>
 
   <div class="toast" id="toast"></div>
 
   <script>
-    // Reading progress bar
-    window.addEventListener('scroll', () => {
-      const h = document.documentElement;
-      const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
-      document.getElementById('progressBar').style.width = Math.min(100, Math.max(0, pct)) + '%';
-    });
+    let currentLang = 'ko';
+    const VIDEO_MAP = {
+      ko: ['videos/roots_01_ko.mp4', 'videos/roots_02_ko.mp4', 'videos/roots_03_ko.mp4'],
+      en: ['videos/roots_01_en.mp4', 'videos/roots_02_en.mp4', 'videos/roots_03_en.mp4']
+    };
+    const SHARE_URLS = {
+      ko: [
+        'https://www.arisenextgen.org/roots/letter.html',
+        'https://www.arisenextgen.org/roots/letter-02.html',
+        'https://www.arisenextgen.org/roots/letter-03.html'
+      ],
+      en: [
+        'https://www.arisenextgen.org/roots/letter-en.html',
+        'https://www.arisenextgen.org/roots/letter-02-en.html',
+        'https://www.arisenextgen.org/roots/letter-03-en.html'
+      ]
+    };
 
-    // Myth toggle
-    function toggleMyth(btn) {
-      const card = btn.closest('.myth-card');
-      const open = card.classList.toggle('open');
-      btn.querySelector('.myth-toggle-pill').textContent = open ? '접기' : '근원 보기';
+    function setLang(lang) {
+      currentLang = lang;
+      document.body.setAttribute('data-lang', lang);
+      document.getElementById('btnKo').classList.toggle('active', lang === 'ko');
+      document.getElementById('btnEn').classList.toggle('active', lang === 'en');
+      for (let i = 1; i <= 3; i++) {
+        const src = document.getElementById('src' + i);
+        const player = document.getElementById('player' + i);
+        const dl = document.getElementById('dl' + i);
+        const url = VIDEO_MAP[lang][i - 1];
+        src.src = url;
+        dl.href = url;
+        player.pause();
+        player.load();
+      }
     }
 
-    // Toast helper
-    let toastTimer;
+    function toggleVideo(id) {
+      const box = document.getElementById(id);
+      const isOpen = box.classList.toggle('open');
+      if (isOpen) {
+        box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      } else {
+        const v = box.querySelector('video');
+        if (v) v.pause();
+      }
+    }
+
+    let tmr;
     function showToast(msg) {
       const t = document.getElementById('toast');
       t.textContent = msg;
       t.classList.add('show');
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => t.classList.remove('show'), 2600);
+      clearTimeout(tmr);
+      tmr = setTimeout(() => t.classList.remove('show'), 2400);
     }
 
-    // LocalStorage auto-save for reflection notes
-    const KEY_PREFIX = 'arise_roots_ep1_';
-    ['q1', 'q2', 'q3'].forEach(id => {
-      const el = document.getElementById(id);
-      const saved = localStorage.getItem(KEY_PREFIX + id);
-      if (saved) el.value = saved;
-      el.addEventListener('input', () => {
-        localStorage.setItem(KEY_PREFIX + id, el.value);
-        document.getElementById('saveHint').textContent = '✅ 묵상 내용이 자동 저장되었습니다.';
-      });
-    });
-
-    // Amen confirmation
-    if (localStorage.getItem(KEY_PREFIX + 'amen') === '1') {
-      const b = document.getElementById('amenBtn');
-      b.classList.add('done');
-      b.textContent = '✅ 아멘! 오늘의 기도 고백 완료';
-    }
-    function confirmAmen() {
-      const b = document.getElementById('amenBtn');
-      b.classList.add('done');
-      b.textContent = '✅ 아멘! 오늘의 기도 고백 완료';
-      localStorage.setItem(KEY_PREFIX + 'amen', '1');
-      showToast('🙏 아멘! 그리스도 안에서 참된 만족을 누리시길 축복합니다.');
-    }
-
-    // Copy for KakaoTalk sharing
-    async function copyForKakao() {
-      const q1 = document.getElementById('q1').value.trim() || '(묵상 중)';
-      const q2 = document.getElementById('q2').value.trim() || '(묵상 중)';
-      const q3 = document.getElementById('q3').value.trim() || '(묵상 중)';
-      const text = [
-        '📖 [성경의 근원을 찾는 묵상 #1]',
-        "하나님이 만드신 '원래의 나' (창 1:27 · 골 1:15 · 빌 4:13)",
-        '',
-        '1) 내가 붙들고 있던 유한한 것:',
-        q1,
-        '',
-        '2) 가짜 행복에 머물러 있던 부분:',
-        q2,
-        '',
-        '3) 그리스도 안에서 누리고 전할 진짜 답:',
-        q3,
-        '',
-        '🙏 아멘! 내게 능력 주시는 자 안에서 모든 것을 할 수 있느니라 (빌 4:13)'
-      ].join('\n');
-
-      try {
-        await navigator.clipboard.writeText(text);
-        showToast('💬 카톡 나눔 문구가 복사되었습니다! 채팅방에 붙여넣기 하세요.');
-      } catch (e) {
-        const ta = document.createElement('textarea');
-        ta.value = text;
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand('copy');
-        document.body.removeChild(ta);
-        showToast('💬 카톡 나눔 문구가 복사되었습니다!');
+    async function copyShare(idx) {
+      const url = SHARE_URLS[currentLang][idx - 1];
+      try { await navigator.clipboard.writeText(url); } catch (e) {
+        const ta = document.createElement('textarea'); ta.value = url; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
       }
+      showToast(currentLang === 'ko' ? '링크가 복사되었습니다. 카톡에 붙여넣어 건네주세요.' : 'Link copied! Paste to share.');
     }
   </script>
 </body>
+
 </html>
