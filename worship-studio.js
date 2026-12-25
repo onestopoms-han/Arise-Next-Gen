@@ -6,6 +6,43 @@
 // 1. Preset Worship Songs Data (Top 10 Authentic Studio Praise Library)
 const PRESET_PRAISE_SONGS = [
   {
+    "id": "here-i-am-to-worship",
+    "titleKo": "빛 되신 주 (Here I Am to Worship)",
+    "titleEn": "Here I Am to Worship",
+    "artist": "어노인팅 (Anointing) / Tim Hughes • 1월 지정 찬양 (악보&가사)",
+    "category": "global",
+    "videoUrl": "assets/here_i_am_to_worship.mp4",
+    "downloadVideoUrl": "assets/here_i_am_to_worship_bilingual.mp4",
+    "audioUrl": "assets/here_i_am_to_worship.mp3",
+    "srtUrl": "assets/here_i_am_to_worship.srt",
+    "videoId": "vKE5c_WqAqg",
+    "duration": 334,
+    "bgImage": "assets/worship_bg.jpg",
+    "lines": [
+      { "start": 0.0, "end": 11.83, "kr": "🎵 빛 되신 주 (Here I Am to Worship) - 어노인팅 전주", "en": "Here I Am to Worship - Anointing (Intro)" },
+      { "start": 11.83, "end": 25.83, "kr": "[1절] 빛 되신 주 어둠 가운데 비추사 내 눈 보게 하셨네", "en": "Light of the world, You stepped down into darkness, opened my eyes, let me see" },
+      { "start": 25.83, "end": 40.08, "kr": "예배하는 선한 마음 주시고 참 소망이 되셨네", "en": "Beauty that made this heart adore You, hope of a life spent with You" },
+      { "start": 40.08, "end": 53.75, "kr": "[후렴] 나 주를 경배하리 엎드려 절하며 고백해 주 나의 하나님", "en": "Here I am to worship, here I am to bow down, here I am to say that You're my God" },
+      { "start": 53.75, "end": 71.75, "kr": "오 사랑스런 주님 존귀한 예수님 아름답고 놀라우신 주", "en": "You're altogether lovely, altogether worthy, altogether wonderful to me" },
+      { "start": 71.75, "end": 84.92, "kr": "[2절] 만유의 주 높임을 받으소서 영광 중에 계신 주", "en": "King of all days, oh so highly exalted, glorious in heaven above" },
+      { "start": 84.92, "end": 99.46, "kr": "겸손하게 낮고 천한 이 땅에 사랑으로 오신 주", "en": "Humbly You came to the earth You created, all for love's sake became poor" },
+      { "start": 99.46, "end": 113.96, "kr": "[후렴] 나 주를 경배하리 엎드려 절하며 고백해 주 나의 하나님", "en": "Here I am to worship, here I am to bow down, here I am to say that You're my God" },
+      { "start": 113.96, "end": 127.29, "kr": "오 사랑스런 주님 존귀한 예수님 아름답고 놀라우신 주", "en": "You're altogether lovely, altogether worthy, altogether wonderful to me" },
+      { "start": 127.29, "end": 140.67, "kr": "나 주를 경배하리 엎드려 절하며 고백해 주 나의 하나님", "en": "Here I am to worship, here I am to bow down, here I am to say that You're my God" },
+      { "start": 140.67, "end": 154.08, "kr": "오 사랑스런 주님 존귀한 예수님 아름답고 놀라우신 주", "en": "You're altogether lovely, altogether worthy, altogether wonderful to me" },
+      { "start": 154.08, "end": 213.79, "kr": "[브릿지] 다 알 수 없네 주의 은혜 내 죄 위한 주 십자가", "en": "I'll never know how much it cost to see my sin upon that cross" },
+      { "start": 213.79, "end": 227.38, "kr": "[후렴] 나 주를 경배하리 엎드려 절하며 고백해 주 나의 하나님", "en": "Here I am to worship, here I am to bow down, here I am to say that You're my God" },
+      { "start": 227.38, "end": 241.04, "kr": "오 사랑스런 주님 존귀한 예수님 아름답고 놀라우신 주", "en": "You're altogether lovely, altogether worthy, altogether wonderful to me" },
+      { "start": 241.04, "end": 254.17, "kr": "나 주를 경배하리 엎드려 절하며 고백해 주 나의 하나님", "en": "Here I am to worship, here I am to bow down, here I am to say that You're my God" },
+      { "start": 254.17, "end": 267.67, "kr": "오 사랑스런 주님 존귀한 예수님 아름답고 놀라우신 주", "en": "You're altogether lovely, altogether worthy, altogether wonderful to me" },
+      { "start": 267.67, "end": 280.92, "kr": "나 주를 경배하리 엎드려 절하며 고백해 주 나의 하나님", "en": "Here I am to worship, here I am to bow down, here I am to say that You're my God" },
+      { "start": 280.92, "end": 294.33, "kr": "오 사랑스런 주님 존귀한 예수님 아름답고 놀라우신 주", "en": "You're altogether lovely, altogether worthy, altogether wonderful to me" },
+      { "start": 294.33, "end": 307.50, "kr": "나 주를 경배하리 엎드려 절하며 고백해 주 나의 하나님", "en": "Here I am to worship, here I am to bow down, here I am to say that You're my God" },
+      { "start": 307.50, "end": 324.58, "kr": "오 사랑스런 주님 존귀한 예수님 아름답고 놀라우신 주", "en": "You're altogether lovely, altogether worthy, altogether wonderful to me" },
+      { "start": 324.58, "end": 334.0, "kr": "🕊️ 빛 되신 주 (Here I Am to Worship) · 아멘", "en": "All Glory to Jesus, Light of the World · Amen" }
+    ]
+  },
+  {
     "id": "jesus-we-enthrone-you",
     "titleKo": "예수 우리 왕이여 (Jesus, We Enthrone You)",
     "titleEn": "Jesus, We Enthrone You",

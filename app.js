@@ -1940,52 +1940,36 @@ const defaultTestimonies = [
   }
 ];
 
-// Routine 4-Step Actual Program Content Seed Data (2026.10 기준)
+// Routine 4-Step Actual Program Content Seed Data (2027.01 기준)
 const defaultRoutineContent = {
   step1: {
-    songId: "as-the-deer",
-    songTitle: "목마른 사슴 (As the Deer)",
-    link: "https://www.youtube.com/watch?v=u97LgdHybVs",
-    content: "전 세계 성도들과 열방의 후대가 한목소리로 고백하는 대표 찬양입니다. (A global anthem sung across all nations.)\n• 지정 찬양 (Official Worship): 목마른 사슴 | As the Deer (비컴퍼니 호산나싱어즈 / Martin Nystrom)\n• Global Subtitles: 한국어 찬양 & 영어 가사 자막 슬라이드 및 고음질 음원 제공\n• 찬양 후 각국 지체들과의 따뜻한 환영과 다국어 인사 (샬롬, Grace and peace to you in Christ)"
+    songId: "here-i-am-to-worship",
+    songTitle: "빛 되신 주 (Here I Am to Worship)",
+    link: "https://www.youtube.com/watch?v=vKE5c_WqAqg",
+    content: "전 세계 성도들과 열방의 후대가 한목소리로 고백하는 1월 지정 찬양입니다. (Official January Worship Anthem sung across all nations.)\n• 지정 찬양 (Official Worship): 빛 되신 주 | Here I Am to Worship (어노인팅 Anointing / Tim Hughes)\n• Global Subtitles: 한국어 찬양 & 영어 가사 자막 슬라이드 및 고음질 MP4/MP3 제공\n• 찬양 후 각국 지체들과의 따뜻한 환영과 다국어 인사 (샬롬, Grace and peace to you in Christ)"
   },
   step2: {
-    scripture: "창세기 3:15, 21 (Genesis 3:15, 21)",
-    title: "원시복음 (Original Gospel) — 여인의 후손 (창3:15, 21)",
-    title_en: "The Original Gospel (Genesis 3:15, 21) – The Offspring of the Woman",
-    pdfUrl: "후대복음말씀_원시복음.pdf",
-    content: `📖 본문: 창세기 3:15, 21 (Genesis 3:15, 21)
-매월 첫 주일 호주 AEST 7:50 PM (한국 18:50)
+    scripture: "플랫폼 활용 가이드 (Platform Guide)",
+    title: "어라이즈 넥스트젠 플랫폼 활용 방법 안내 (How to Use the Arise Next-Gen Platform)",
+    title_en: "How to Use the Arise Next-Gen Global Prayer Platform",
+    pdfUrl: "",
+    content: `💻 2027년 1월 모임 특별 순서: 이번 달은 별도 말씀 없이 어라이즈 넥스트젠 플랫폼(www.arisenextgen.org) 활용 방법을 함께 나눕니다.
+(January 2027 Special Session: Instead of a new Word message this month, we will walk through how to use the Arise Next-Gen Platform.)
 
-[원시복음 (Original Gospel) — 여인의 후손 (창3:15, 21) | The Original Gospel – The Offspring of the Woman]
-절대 절망속에 빠져버린 인간을 버려두지 않으시고 하나님은 바로 구원의 문을 여셨다.
-(God did not abandon humanity, who had fallen into absolute despair. Instead, He immediately opened the door to salvation.)
+1. 🎶 찬양 한·영 자막 플레이어 & MP4/MP3 다운로드 (Worship Studio & Downloads)
+• 1단계 지정 찬양(빛 되신 주 등)을 줌(Zoom) 전체화면 한·영 자막으로 함께 찬양하고, 한·영 자막이 입혀진 MP4 영상과 MP3 음원을 누구나 무료로 다운로드할 수 있습니다.
 
-1. 아담의 후손 (The Descendants of Adam)
-원죄를 가진 아담의 후손은 절대절망에서 단 한 사람도 빠져나올수 없다. 다른종교를 비방하려는것이 아니고 부처가 인간의 생로병사를 고민한 현명한 철학자일수 있지만 하나님은 아니다. 훌륭한 종교 지도자가 많겠지만 하나님은 아니다. 이들 모두 아담의 후손이기 때문에, 원죄가 있어 구원자가 될수 없다.
-(The descendants of Adam, who inherited original sin, cannot escape from absolute despair—not even a single person. I am not trying to criticize other religions. Buddha may have been a wise philosopher who deeply reflected on human birth, aging, sickness, and death, but he is not God. There may be many great religious leaders, but they are not God. All of them are descendants of Adam, and because they have original sin, they cannot be the Savior.)
+2. 📖 후대 복음 말씀 아카이브 & PPT/PDF (Sermon Archive, Zoom PPT & PDF)
+• 지금까지 나눈 1~3번 말씀(1. 원래인간 / 2. 원죄-절대절망에 빠진 나 / 3. 원시복음-여인의 후손)을 언제든 다시 보고, 줌 발표용 PPT 슬라이드·PPTX·A4 PDF로 활용할 수 있습니다.
 
-2. 여인의 후손 (창3:15) (The Offspring of the Woman – Genesis 3:15)
-1) 인간을 구원할자는 여인의 후손, 즉 동정녀 마리아를 통해 오셔야하고, (The One who would save humanity had to come as the offspring of the woman, that is, through the Virgin Mary.)
-2) 참하나님이면서 참사람으로 오셔야한다 (He had to come as both fully God and fully man.)
-3) 십자가에서 죽으셔야한다 (He had to die on the cross.)
-4) 부활하셔서 사탄의 머리를 깨뜨릴 권세가 있으셔야한다 (He had to rise from the dead and have the authority to crush Satan's head.)
-5) 재림주로 오실것이다. (He will come again as the returning Lord.)
-이 모든것을 만족시키는 분은 인류 역사상 예수님 한분밖에 없다.
-(Throughout all of human history, Jesus Christ is the only One who fulfills all these requirements.)
+3. 🕊️ 공동 기도문 가로 슬라이드 & 인쇄/PDF (Joint Prayer Guide)
+• 4대 중보기도(메시지 기도·나·모든 민족·후대)를 가로 한눈에 보기 슬라이드, 줌 전체화면, PDF 및 세로 인쇄로 개인·가정·다민족 기도모임에서 바로 사용하세요.
 
-3. 구원의 방법- 가죽옷 (창3:21) (The Way of Salvation – Garments of Skin – Genesis 3:21)
-하나님은 인간을 절대 절망에서 건져내기위해 우리 죄 되신 짐승이 죽어 피를 흘리게했고 그 짐승의 가죽옷으로 우리의 수치를 가려주셨다. 우리의 어린양 예수께서 십자가에서 죽으셔서 피 흘려주셨고 그 피의 옷으로 우리 죄의 수치를 가려주신것이다.
-(For humanity to escape from absolute despair, an animal had to die and shed its blood because of our sins, and God covered our shame with garments made from its skin. Jesus, our Lamb of God, died on the cross and shed His blood for us. Through His blood, He covered the shame of our sins.)
+4. 🌱 믿음의 후대관 — 복음 동화·만화 영상·유튜브 쇼츠 (Next-Gen Kids Zone)
+• 어린이·후대를 위한 7단계 복음 동화책, 입체 낭독극, 한·영 만화 요약 영상, 9:16 유튜브 쇼츠(Shorts)를 바로 시청하고 공유할 수 있습니다.
 
-[기억할것 | Things to Remember]
-• 하나님 앞에는 죄의 크기가 없다. 살인죄가 클까요 남을 미워한죄가 클까요? 성경은 같다고 말한다 (요일3:15)
-  (Before God, there is no difference in the seriousness of sin. Which is the greater sin—murdering someone or hating someone? The Bible says they are the same. — 1 John 3:15)
-• 착하고 진실하면 될까요? 무엇이 죄일까요? 성경은 하나님 떠나있는 상태가 죄라서 아무도 죄를 안 짖고 살 사람이 없다고 말한다 (롬 3:23)
-  (Is it enough simply to be good and honest? What is sin? The Bible teaches that being separated from God is sin, and therefore, no one can live without sinning. — Romans 3:23)
-• 죄로 오는 저주는 어느누구도 감당할수 없다. 우리는 모두 죄인이고 다 죽고 다 실패해도 우리가 할수 있는건 없다 (롬6:23)
-  (No one can bear the curse that comes from sin. We are all sinners, and even if we all die and fail, there is nothing we can do to save ourselves. — Romans 6:23)
-• 그래서 오직 여인의 후손(그리스도)이 오셔야했다. 그분을 통해서만 하나님을 만날수 있다. (요14:6)
-  (That is why the offspring of the woman (Christ) had to come. Only through Him can we meet God. — John 14:6)`
+5. 🙏 글로벌 기도 정원 & 은혜의 간증 (Global Prayer Wall & Grace Feed)
+• 8개국 다국어 자동 번역 지원으로 각 나라의 기도제목과 현장 응답 간증을 올리고 함께 '아멘'으로 중보할 수 있습니다.`
   },
   step3: {
     title: "함께 기도합시다 (Let Us Pray Together)",
@@ -2043,8 +2027,8 @@ const defaultRoutineContent = {
 
 // Meeting Settings Seed Data (호주 퀸즈랜드 7:50 PM AEST 기준 - 매월 첫 주일)
 const defaultMeetingSettings = {
-  // 2026년 12월 6일 (일) 호주 퀸즈랜드 7:50 PM (AEST, UTC+10) = 한국 18:50 KST (UTC+9)
-  meetingDate: "2026-12-06T19:50:00+10:00",
+  // 2027년 1월 3일 (일) 호주 퀸즈랜드 7:50 PM (AEST, UTC+10) = 한국 18:50 KST (UTC+9)
+  meetingDate: "2027-01-03T19:50:00+10:00",
   zoomUrl: "https://us06web.zoom.us/j/84752215344?pwd=6jMYQiKD0mfiDwKKBw41NPj77pvMMb.1",
   meetingId: "ID: 847 5221 5344 / PW: 641747"
 };
@@ -2150,7 +2134,7 @@ In our current state, we fail to exercise dominion—whether over our nation, pe
 ];
 
 // Always sync newly added nations & routine content & meeting settings (Force Mobile Cache Sync)
-const DATA_VERSION = 'v20261117_v62_original_gospel_title';
+const DATA_VERSION = 'v20261225_v84_jan2027_here_i_am_platform_guide';
 
 
 if (localStorage.getItem('prayer_hub_data_ver') !== DATA_VERSION) {
@@ -2169,8 +2153,8 @@ let testimonies = (JSON.parse(localStorage.getItem('prayer_hub_testimonies')) ||
 let routineContent = JSON.parse(localStorage.getItem('prayer_hub_routine_content')) || defaultRoutineContent;
 // Ensure designated song title is always cleanly displayed
 if (routineContent && routineContent.step1 && (!routineContent.step1.songTitle || routineContent.step1.songTitle.includes('애수'))) {
-  routineContent.step1.songId = 'as-the-deer';
-  routineContent.step1.songTitle = '목마른 사슴 (As the Deer)';
+  routineContent.step1.songId = 'here-i-am-to-worship';
+  routineContent.step1.songTitle = '빛 되신 주 (Here I Am to Worship)';
 }
 let meetingSettings = JSON.parse(localStorage.getItem('prayer_hub_meeting_settings')) || defaultMeetingSettings;
 let currentFilter = 'all';
@@ -2183,34 +2167,12 @@ let currentVideoSermon = null;
 let currentDetailSermon = null;
 let currentPresenterSermon = null;
 
-// Force ensure 11월 이번달 말씀 and 10월 지난달 말씀 are 100% strictly synced
+// Sync Step 2 with latest defaultRoutineContent (Jan 2027 Platform Guide)
 try {
-  routineContent.step2 = {
-    scripture: "창세기 3:1-14 (Genesis 3:1-14)",
-    title: "원죄 (Original Sin) — 창세기 3장 문제",
-    title_en: "Original Sin — Genesis Chapter 3",
-    pdfUrl: "후대복음말씀_원죄.pdf",
-    content: `📖 본문: 창세기 3:1-14 (Genesis 3:1-14)
-매월 첫 주일 호주 AEST 7:50 PM (한국 18:50)
-
-[원죄 (Original Sin) — 창세기 3장 문제]
-1. 모든 인간의 근본문제 (The fundamental problem of all humanity)
-1) 하나님 떠남 (Separation from God)
-2) 죄-하나님 떠나 있는게 죄, 죄를 지을수 밖에 없는 상태 (Sin)
-3) 사탄- 마귀의 종, 운명팔자에서 빠져 나올수 없게 됨 (Satan)
-
-2. 그래서 찾아온 문제 (The problems that ensued)
-• 하나님과 같이 되어: 자기가 신이 되고 싶은 뉴에이지 사상
-• 선악을: 판단, 정죄 | 눈이 밝아져: 영안 닫히고 육신의 눈 열림
-• 벗은 줄을 알고: 수치심 | 무화과나무 잎을 엮어 치마: 포장, 율법, 윤리, 도덕
-• 낯을 피하여: 어리석음 | 숨은지라: 죄의식 | 두려워하여: 염려, 두려움 | 원망과 핑계
-
-3. 인간의 현주소-절대절망 (The current state of humanity—Absolute despair)
-모든게 다 안되는 상태 (칼빈-전적타락). 우울증, 불안, 초조, 근심, 염려, 무기력감, 공황장애, 알콜/마약 중독, 인간관계 깨짐 등 우리 후대와 모든 민족에게 당연히 올 수밖에 없는 문제입니다.
-
-📄 이번 달 5페이지 공식 원본 PDF: 후대복음말씀_원죄.pdf`
-  };
-  localStorage.setItem('prayer_hub_routine_content', JSON.stringify(routineContent));
+  if (!routineContent.step2 || !routineContent.step2.title) {
+    routineContent.step2 = { ...defaultRoutineContent.step2 };
+    localStorage.setItem('prayer_hub_routine_content', JSON.stringify(routineContent));
+  }
 
   // Sync sermons
   let sNov = sermons.find(s => s.id === 'sermon-20261101');
@@ -2220,12 +2182,12 @@ try {
   }
   sNov.date = "2026-11-01T19:50:00+10:00";
   sNov.displayDate = "2026년 11월 1일 (일) 19:50 (AEST) / 18:50 (KST)";
-  sNov.title = "원죄 (Original Sin) — 창세기 3장 문제";
-  sNov.title_en = "Original Sin — The Genesis 3 Problem";
+  sNov.title = "원죄 (Original Sin) — 절대절망에 빠진 나 (창3장)";
+  sNov.title_en = "Original Sin — Myself Fallen into Absolute Despair (Genesis 3)";
   sNov.scripture = "창세기 3:1-14 (Genesis 3:1-14)";
   sNov.speaker = "진행: 한옥주 / 통역: 아이리스";
   sNov.pdfUrl = "후대복음말씀_원죄.pdf";
-  sNov.isFeatured = true;
+  sNov.isFeatured = false;
   sNov.summary = `1. 모든 인간의 근본문제: 1) 하나님 떠남 2) 죄 3) 사탄
 2. 그래서 찾아온 문제: 하나님과 같이 되어(뉴에이지), 선악 판단/정죄, 영안 닫힘, 수치심, 무화과 잎 치마, 두려움, 원망, 핑계
 3. 인간의 현주소-절대절망: 모든게 다 안되는 상태 (칼빈-전적타락). 후대와 모든 민족에게 필연적으로 오는 문제.
@@ -3071,11 +3033,11 @@ function renderWorshipLounge() {
         pool[(startIndex + 1) % total],
         pool[(startIndex + 2) % total]
       ];
-      // Highlight current meeting song in weekly if available, fallback to as-the-deer
+      // Highlight current meeting song in weekly if available, fallback to here-i-am-to-worship
       const targetMeetingSongId = (typeof routineContent !== 'undefined' && routineContent.step1?.songId) 
         ? routineContent.step1.songId 
-        : 'as-the-deer';
-      const meetingPraise = pool.find(s => s.id === targetMeetingSongId) || pool.find(s => s.id === 'as-the-deer');
+        : 'here-i-am-to-worship';
+      const meetingPraise = pool.find(s => s.id === targetMeetingSongId) || pool.find(s => s.id === 'here-i-am-to-worship');
       if (meetingPraise) {
         if (!displaySongs.some(s => s.id === meetingPraise.id)) {
           displaySongs[0] = meetingPraise;
@@ -3739,8 +3701,8 @@ function renderRoutineDisplay() {
     const btnDlMp4 = document.getElementById('btnDownloadStep1Mp4');
     const btnDlMp3 = document.getElementById('btnDownloadStep1Mp3');
     if ((btnDlMp4 || btnDlMp3) && typeof PRESET_PRAISE_SONGS !== 'undefined') {
-      const sId = data.step1?.songId || routineContent?.step1?.songId || 'as-the-deer';
-      const matchedSong = PRESET_PRAISE_SONGS.find(s => s.id === sId || (songTitleText && s.titleKo && songTitleText.includes(s.titleKo.split(' ')[0]))) || PRESET_PRAISE_SONGS.find(s => s.id === 'as-the-deer');
+      const sId = data.step1?.songId || routineContent?.step1?.songId || 'here-i-am-to-worship';
+      const matchedSong = PRESET_PRAISE_SONGS.find(s => s.id === sId || (songTitleText && s.titleKo && songTitleText.includes(s.titleKo.split(' ')[0]))) || PRESET_PRAISE_SONGS.find(s => s.id === 'here-i-am-to-worship');
       if (matchedSong) {
         const safeName = (matchedSong.titleKo || '찬양').replace(/[^a-zA-Z0-9가-힣_-]/g, '_');
         const dlVideoUrl = matchedSong.downloadVideoUrl || matchedSong.videoUrl;
@@ -4675,6 +4637,7 @@ let currentPptSlideIndex = 0;
 
 function getTotalWordPptSlides(data) {
   const d = data || getWordPresentationData();
+  if (d && d.isPlatformGuide) return 5;
   if (d && d.isProtoGospel) return 6;
   return (d && d.scriptureKorean && d.scriptureKorean.length > 7) ? 6 : 3;
 }
@@ -4870,6 +4833,61 @@ function getWordPresentationData() {
   const rawTitle = data.title || "";
   const rawScripture = data.scripture || "";
   const rawPdf = data.pdfUrl || "";
+
+  const isPlatformGuide = !custom && (
+                            rawTitle.includes("플랫폼") ||
+                            rawTitle.includes("Platform") ||
+                            rawScripture.includes("플랫폼") ||
+                            rawScripture.includes("Platform")
+                          );
+
+  if (isPlatformGuide) {
+    return {
+      isPlatformGuide: true,
+      meetingTitle: "2027 어라이즈 넥스트젠 30분 기도모임",
+      meetingTitleEn: "2027 Arise Next-Gen 30-Minute Prayer Meeting · Step 2: Platform Guide",
+      meetingSub: "4단계 순서 중 2단계: 플랫폼 활용 방법 안내 (5분)",
+      title: "어라이즈 넥스트젠 플랫폼 활용 가이드",
+      titleEn: "How to Use the Arise Next-Gen Platform",
+      scripture: "www.arisenextgen.org (이번 달은 말씀 없이 플랫폼 활용 안내)",
+      theme: "전 세계 다민족과 후대가 찬양·말씀·기도·복음동화를 한곳에서 누리고 나누는 방법",
+      themeEn: "How All Nations & the Next Generation Can Worship, Learn, Pray, and Share on One Hub",
+      pdfUrl: "",
+      meetingTime: "2027년 1월 3일 (일) 19:50 (AEST) / 18:50 (KST) · Sun, Jan 3, 2027 (7:50 PM AEST / 6:50 PM KST)",
+      scriptureKorean: [],
+      scriptureEnglish: [],
+      points: [
+        {
+          num: 1,
+          headingKo: "1. 🎶 찬양 한·영 자막 플레이어 & 무료 다운로드",
+          headingEn: "1. Bilingual Worship Player & Free Downloads",
+          titleKo: `• 메인 홈 1단계 또는 [찬양 라운지]에서 이번 달 지정 찬양(빛 되신 주 / Here I Am to Worship)을 바로 재생할 수 있습니다.\n• [🖥️ 줌 전체화면 (F)]을 누르면 줌(Zoom) 화면공유에 최적화된 한·영 1:1 자막으로 전 세계 성도들이 함께 찬양할 수 있습니다.\n• [📥 한·영 자막 MP4 다운로드] 및 [🎵 MP3 음원 다운로드] 버튼으로 누구나 개인·가정·교회 예배에 무료로 활용할 수 있습니다.`,
+          titleEn: `• Play this month's official praise song (Here I Am to Worship) right from Step 1 or the Worship Lounge.\n• Click [Zoom Fullscreen (F)] to sing together across nations with synchronized 1:1 Korean & English subtitles.\n• Anyone can freely download the hardsubbed Bilingual MP4 video and MP3 audio for personal, family, or church worship.`
+        },
+        {
+          num: 2,
+          headingKo: "2. 📖 말씀 아카이브 & 🕊️ 공동 기도문 가로 슬라이드",
+          headingEn: "2. Sermon Archive & Horizontal Joint Prayer Slides",
+          titleKo: `• [말씀 아카이브]에 1번 원래인간, 2번 원죄(절대절망에 빠진 나), 3번 원시복음(여인의 후손) 말씀과 줌 PPT 슬라이드·PPTX·A4 PDF가 모두 정리되어 있습니다.\n• [공동 기도문]에서 4대 중보기도(메시지·나·모든 민족·후대)를 가로 3단 한눈에 보기 슬라이드, 줌 전체화면, PDF 보기로 바로 활용할 수 있습니다.\n• 개인·부부·가족·다민족 기도모임에서 언제든 펼쳐서 함께 기도하세요.`,
+          titleEn: `• Visit the Sermon Archive anytime for Messages 1–3 (Original Blessing, Original Sin, The Original Gospel) with Zoom PPT slides, PPTX, and A4 PDFs.\n• Open the Joint Prayer Guide for the 4-Pillar Intercessory Prayers in horizontal 3-column at-a-glance slides, Zoom fullscreen, and printable PDF.\n• Use them freely in personal, family, and multi-ethnic prayer gatherings.`
+        },
+        {
+          num: 3,
+          headingKo: "3. 🌱 믿음의 후대관 — 복음 동화 · 만화 영상 · 유튜브 쇼츠",
+          headingEn: "3. Next-Gen Kids Zone — Storybook, Cartoons & Shorts",
+          titleKo: `• [믿음의 후대관]에서 창세기 1~3장 7단계 복음 동화책과 캐릭터별 입체 낭독극을 한·영 음성으로 들을 수 있습니다.\n• [🎬 애니메이션 영상] 탭에서 1~3편 말씀 요약 만화와 7장 완본 영상을 한국어/한·영 성우 버전으로 시청·다운로드할 수 있습니다.\n• 9:16 세로형 [유튜브 쇼츠(Shorts)] 전용 파일과 제목·설명 복사 키트로 자녀·주일학교·SNS에 복음을 쉽게 전할 수 있습니다.`,
+          titleEn: `• Enjoy the 7-chapter Genesis 1–3 Gospel Storybook and multi-voice role-play drama in Korean & English inside the Kids Zone.\n• Watch and download cartoon summary videos (Korean or Bilingual voiceover) in the Animation Video tab.\n• Share the Gospel effortlessly with 9:16 vertical YouTube Shorts MP4s and ready-to-copy titles and descriptions.`
+        },
+        {
+          num: 4,
+          headingKo: "4. 🙏 글로벌 기도 정원 & 🌟 은혜의 간증 나눔",
+          headingEn: "4. Global Prayer Wall & Grace Testimonies",
+          titleKo: `• [기도 정원]에서 8개국 열방의 기도제목을 언어 장벽 없이 자동 번역으로 읽고 [아멘 🙏]으로 함께 중보할 수 있습니다.\n• [은혜의 간증]에 현장에서 누린 복음 응답과 감사를 나누며 전 세계 지체들을 세워주세요.\n• 상단 언어 선택 버튼(🇰🇷/🇺🇸/🇨🇳/🇫🇷/🇹🇭/🇮🇩/🇲🇲/🇪🇬)으로 모든 민족이 자기 모국어로 플랫폼을 활용할 수 있습니다!`,
+          titleEn: `• Read prayer requests from 8 nations with automatic translation on the Global Prayer Wall and click [Amen 🙏] to intercede together.\n• Share your field responses and thanksgiving testimonies on the Grace Feed to encourage disciples worldwide.\n• Switch languages anytime at the top bar so every nation can use the platform in their own language!`
+        }
+      ]
+    };
+  }
 
   const isOriginalBlessing = (rawId === 'sermon-20261004') ||
                              rawTitle.includes("원래인간") || 
@@ -5186,6 +5204,35 @@ function renderPptSlide(index) {
           </div>
           <div style="font-size: 0.92rem; font-weight: 800; color: #38bdf8; font-style: normal;">
             ▶ 방향키(→)나 스페이스바로 다음 슬라이드 · Press Right Arrow (→) or Spacebar for Next Slide
+          </div>
+        </div>
+      </div>
+    `;
+  } else if (data.isPlatformGuide) {
+    // Slides 2, 3, 4, 5 -> Platform Guide Points 1..4 (1:1 identical Korean & English font size & bold weight)
+    const pt = data.points[index - 1] || data.points[0];
+    slideContent.innerHTML = `
+      <div class="ppt-slide-header" style="margin-bottom: 0.9rem;">
+        <div class="ppt-slide-step-badge">STEP 2 : PLATFORM USAGE GUIDE — PART 0${pt.num} / 04</div>
+        <h2 class="ppt-slide-main-title" style="font-size: 1.8rem;">💻 ${escapeHtml(pt.headingKo)} (${escapeHtml(pt.headingEn)})</h2>
+      </div>
+      <div class="ppt-scripture-grid" style="flex: 1; gap: 1.2rem; min-height: 0;">
+        <div class="ppt-scripture-box" style="padding: 1.3rem 1.5rem; overflow-y: auto;">
+          <div class="ppt-box-header" style="margin-bottom: 0.85rem;">
+            <span class="ppt-box-lang">🇰🇷 한국어 안내 (Korean)</span>
+            <span class="ppt-box-label">GUIDE 0${pt.num}</span>
+          </div>
+          <div style="font-size: 1.12rem; font-weight: 800; color: #ffffff; line-height: 1.8; white-space: pre-line; font-style: normal;">
+            ${escapeHtml(pt.titleKo)}
+          </div>
+        </div>
+        <div class="ppt-scripture-box" style="padding: 1.3rem 1.5rem; overflow-y: auto;">
+          <div class="ppt-box-header" style="margin-bottom: 0.85rem;">
+            <span class="ppt-box-lang">🇺🇸 English Guide (1:1 Size &amp; Bold)</span>
+            <span class="ppt-box-label">GUIDE 0${pt.num}</span>
+          </div>
+          <div style="font-size: 1.12rem; font-weight: 800; color: #38bdf8; line-height: 1.8; white-space: pre-line; font-style: normal;">
+            ${escapeHtml(pt.titleEn)}
           </div>
         </div>
       </div>
@@ -5949,6 +5996,61 @@ function openWordPdfModal(customSermon) {
   const rawTitle = targetData.title || "";
   const rawScripture = targetData.scripture || "";
   const rawPdf = targetData.pdfUrl || "";
+
+  const isPlatformGuide = !custom && (
+                            rawTitle.includes("플랫폼") ||
+                            rawTitle.includes("Platform") ||
+                            rawScripture.includes("플랫폼") ||
+                            rawScripture.includes("Platform")
+                          );
+
+  if (isPlatformGuide) {
+    return {
+      isPlatformGuide: true,
+      meetingTitle: "2027 어라이즈 넥스트젠 30분 기도모임",
+      meetingTitleEn: "2027 Arise Next-Gen 30-Minute Prayer Meeting · Step 2: Platform Guide",
+      meetingSub: "4단계 순서 중 2단계: 플랫폼 활용 방법 안내 (5분)",
+      title: "어라이즈 넥스트젠 플랫폼 활용 가이드",
+      titleEn: "How to Use the Arise Next-Gen Platform",
+      scripture: "www.arisenextgen.org (이번 달은 말씀 없이 플랫폼 활용 안내)",
+      theme: "전 세계 다민족과 후대가 찬양·말씀·기도·복음동화를 한곳에서 누리고 나누는 방법",
+      themeEn: "How All Nations & the Next Generation Can Worship, Learn, Pray, and Share on One Hub",
+      pdfUrl: "",
+      meetingTime: "2027년 1월 3일 (일) 19:50 (AEST) / 18:50 (KST) · Sun, Jan 3, 2027 (7:50 PM AEST / 6:50 PM KST)",
+      scriptureKorean: [],
+      scriptureEnglish: [],
+      points: [
+        {
+          num: 1,
+          headingKo: "1. 🎶 찬양 한·영 자막 플레이어 & 무료 다운로드",
+          headingEn: "1. Bilingual Worship Player & Free Downloads",
+          titleKo: `• 메인 홈 1단계 또는 [찬양 라운지]에서 이번 달 지정 찬양(빛 되신 주 / Here I Am to Worship)을 바로 재생할 수 있습니다.\n• [🖥️ 줌 전체화면 (F)]을 누르면 줌(Zoom) 화면공유에 최적화된 한·영 1:1 자막으로 전 세계 성도들이 함께 찬양할 수 있습니다.\n• [📥 한·영 자막 MP4 다운로드] 및 [🎵 MP3 음원 다운로드] 버튼으로 누구나 개인·가정·교회 예배에 무료로 활용할 수 있습니다.`,
+          titleEn: `• Play this month's official praise song (Here I Am to Worship) right from Step 1 or the Worship Lounge.\n• Click [Zoom Fullscreen (F)] to sing together across nations with synchronized 1:1 Korean & English subtitles.\n• Anyone can freely download the hardsubbed Bilingual MP4 video and MP3 audio for personal, family, or church worship.`
+        },
+        {
+          num: 2,
+          headingKo: "2. 📖 말씀 아카이브 & 🕊️ 공동 기도문 가로 슬라이드",
+          headingEn: "2. Sermon Archive & Horizontal Joint Prayer Slides",
+          titleKo: `• [말씀 아카이브]에 1번 원래인간, 2번 원죄(절대절망에 빠진 나), 3번 원시복음(여인의 후손) 말씀과 줌 PPT 슬라이드·PPTX·A4 PDF가 모두 정리되어 있습니다.\n• [공동 기도문]에서 4대 중보기도(메시지·나·모든 민족·후대)를 가로 3단 한눈에 보기 슬라이드, 줌 전체화면, PDF 보기로 바로 활용할 수 있습니다.\n• 개인·부부·가족·다민족 기도모임에서 언제든 펼쳐서 함께 기도하세요.`,
+          titleEn: `• Visit the Sermon Archive anytime for Messages 1–3 (Original Blessing, Original Sin, The Original Gospel) with Zoom PPT slides, PPTX, and A4 PDFs.\n• Open the Joint Prayer Guide for the 4-Pillar Intercessory Prayers in horizontal 3-column at-a-glance slides, Zoom fullscreen, and printable PDF.\n• Use them freely in personal, family, and multi-ethnic prayer gatherings.`
+        },
+        {
+          num: 3,
+          headingKo: "3. 🌱 믿음의 후대관 — 복음 동화 · 만화 영상 · 유튜브 쇼츠",
+          headingEn: "3. Next-Gen Kids Zone — Storybook, Cartoons & Shorts",
+          titleKo: `• [믿음의 후대관]에서 창세기 1~3장 7단계 복음 동화책과 캐릭터별 입체 낭독극을 한·영 음성으로 들을 수 있습니다.\n• [🎬 애니메이션 영상] 탭에서 1~3편 말씀 요약 만화와 7장 완본 영상을 한국어/한·영 성우 버전으로 시청·다운로드할 수 있습니다.\n• 9:16 세로형 [유튜브 쇼츠(Shorts)] 전용 파일과 제목·설명 복사 키트로 자녀·주일학교·SNS에 복음을 쉽게 전할 수 있습니다.`,
+          titleEn: `• Enjoy the 7-chapter Genesis 1–3 Gospel Storybook and multi-voice role-play drama in Korean & English inside the Kids Zone.\n• Watch and download cartoon summary videos (Korean or Bilingual voiceover) in the Animation Video tab.\n• Share the Gospel effortlessly with 9:16 vertical YouTube Shorts MP4s and ready-to-copy titles and descriptions.`
+        },
+        {
+          num: 4,
+          headingKo: "4. 🙏 글로벌 기도 정원 & 🌟 은혜의 간증 나눔",
+          headingEn: "4. Global Prayer Wall & Grace Testimonies",
+          titleKo: `• [기도 정원]에서 8개국 열방의 기도제목을 언어 장벽 없이 자동 번역으로 읽고 [아멘 🙏]으로 함께 중보할 수 있습니다.\n• [은혜의 간증]에 현장에서 누린 복음 응답과 감사를 나누며 전 세계 지체들을 세워주세요.\n• 상단 언어 선택 버튼(🇰🇷/🇺🇸/🇨🇳/🇫🇷/🇹🇭/🇮🇩/🇲🇲/🇪🇬)으로 모든 민족이 자기 모국어로 플랫폼을 활용할 수 있습니다!`,
+          titleEn: `• Read prayer requests from 8 nations with automatic translation on the Global Prayer Wall and click [Amen 🙏] to intercede together.\n• Share your field responses and thanksgiving testimonies on the Grace Feed to encourage disciples worldwide.\n• Switch languages anytime at the top bar so every nation can use the platform in their own language!`
+        }
+      ]
+    };
+  }
 
   const isOriginalBlessing = (rawId === 'sermon-20261004') ||
                              rawTitle.includes("원래인간") || 
