@@ -2134,7 +2134,7 @@ In our current state, we fail to exercise dominion—whether over our nation, pe
 ];
 
 // Always sync newly added nations & routine content & meeting settings (Force Mobile Cache Sync)
-const DATA_VERSION = 'v20261225_v84_jan2027_here_i_am_platform_guide';
+const DATA_VERSION = 'v20261225_v85_jan2027_platform_guide_with_roots';
 
 
 if (localStorage.getItem('prayer_hub_data_ver') !== DATA_VERSION) {
@@ -4637,7 +4637,7 @@ let currentPptSlideIndex = 0;
 
 function getTotalWordPptSlides(data) {
   const d = data || getWordPresentationData();
-  if (d && d.isPlatformGuide) return 5;
+  if (d && d.isPlatformGuide) return 6;
   if (d && d.isProtoGospel) return 6;
   return (d && d.scriptureKorean && d.scriptureKorean.length > 7) ? 6 : 3;
 }
@@ -4859,29 +4859,36 @@ function getWordPresentationData() {
       points: [
         {
           num: 1,
-          headingKo: "1. 🎶 찬양 한·영 자막 플레이어 & 무료 다운로드",
-          headingEn: "1. Bilingual Worship Player & Free Downloads",
+          headingKo: "1. ✉️ 성경이 말하는 근원을 찾아서 (/roots/ 제자사역 시리즈)",
+          headingEn: "1. Finding the Biblical Roots (Discipleship Letters & Videos)",
+          titleKo: `• 메인 화면 상단 배너 [성경이 말하는 근원을 찾아서]에서 바로 열 수 있는 제자사역 전용 페이지입니다.\n• #01 원래의 나 · #02 원죄(절대절망) · #03 원시복음(여인의 후손과 가죽옷)의 한국어·영어 한 장의 편지(Letter)와 묵상 영상을 한눈에 볼 수 있습니다.\n• 카카오톡·메신저로 링크나 편지 이미지를 바로 공유하여 전도·양육과 개인 묵상에 폭넓게 활용하세요!`,
+          titleEn: `• Open [Finding the Biblical Roots (/roots/)] right from the Home banner—a dedicated discipleship series.\n• Read one-page Korean & English letters and watch devotion videos for #01 Original Me, #02 Original Sin, and #03 The Original Gospel.\n• Easily share the link or letter cards via KakaoTalk and messaging apps for personal devotion and evangelism!`
+        },
+        {
+          num: 2,
+          headingKo: "2. 🎶 찬양 한·영 자막 플레이어 & 무료 다운로드",
+          headingEn: "2. Bilingual Worship Player & Free Downloads",
           titleKo: `• 메인 홈 1단계 또는 [찬양 라운지]에서 이번 달 지정 찬양(빛 되신 주 / Here I Am to Worship)을 바로 재생할 수 있습니다.\n• [🖥️ 줌 전체화면 (F)]을 누르면 줌(Zoom) 화면공유에 최적화된 한·영 1:1 자막으로 전 세계 성도들이 함께 찬양할 수 있습니다.\n• [📥 한·영 자막 MP4 다운로드] 및 [🎵 MP3 음원 다운로드] 버튼으로 누구나 개인·가정·교회 예배에 무료로 활용할 수 있습니다.`,
           titleEn: `• Play this month's official praise song (Here I Am to Worship) right from Step 1 or the Worship Lounge.\n• Click [Zoom Fullscreen (F)] to sing together across nations with synchronized 1:1 Korean & English subtitles.\n• Anyone can freely download the hardsubbed Bilingual MP4 video and MP3 audio for personal, family, or church worship.`
         },
         {
-          num: 2,
-          headingKo: "2. 📖 말씀 아카이브 & 🕊️ 공동 기도문 가로 슬라이드",
-          headingEn: "2. Sermon Archive & Horizontal Joint Prayer Slides",
+          num: 3,
+          headingKo: "3. 📖 말씀 아카이브 & 🕊️ 공동 기도문 가로 슬라이드",
+          headingEn: "3. Sermon Archive & Horizontal Joint Prayer Slides",
           titleKo: `• [말씀 아카이브]에 1번 원래인간, 2번 원죄(절대절망에 빠진 나), 3번 원시복음(여인의 후손) 말씀과 줌 PPT 슬라이드·PPTX·A4 PDF가 모두 정리되어 있습니다.\n• [공동 기도문]에서 4대 중보기도(메시지·나·모든 민족·후대)를 가로 3단 한눈에 보기 슬라이드, 줌 전체화면, PDF 보기로 바로 활용할 수 있습니다.\n• 개인·부부·가족·다민족 기도모임에서 언제든 펼쳐서 함께 기도하세요.`,
           titleEn: `• Visit the Sermon Archive anytime for Messages 1–3 (Original Blessing, Original Sin, The Original Gospel) with Zoom PPT slides, PPTX, and A4 PDFs.\n• Open the Joint Prayer Guide for the 4-Pillar Intercessory Prayers in horizontal 3-column at-a-glance slides, Zoom fullscreen, and printable PDF.\n• Use them freely in personal, family, and multi-ethnic prayer gatherings.`
         },
         {
-          num: 3,
-          headingKo: "3. 🌱 믿음의 후대관 — 복음 동화 · 만화 영상 · 유튜브 쇼츠",
-          headingEn: "3. Next-Gen Kids Zone — Storybook, Cartoons & Shorts",
+          num: 4,
+          headingKo: "4. 🌱 믿음의 후대관 — 복음 동화 · 만화 영상 · 유튜브 쇼츠",
+          headingEn: "4. Next-Gen Kids Zone — Storybook, Cartoons & Shorts",
           titleKo: `• [믿음의 후대관]에서 창세기 1~3장 7단계 복음 동화책과 캐릭터별 입체 낭독극을 한·영 음성으로 들을 수 있습니다.\n• [🎬 애니메이션 영상] 탭에서 1~3편 말씀 요약 만화와 7장 완본 영상을 한국어/한·영 성우 버전으로 시청·다운로드할 수 있습니다.\n• 9:16 세로형 [유튜브 쇼츠(Shorts)] 전용 파일과 제목·설명 복사 키트로 자녀·주일학교·SNS에 복음을 쉽게 전할 수 있습니다.`,
           titleEn: `• Enjoy the 7-chapter Genesis 1–3 Gospel Storybook and multi-voice role-play drama in Korean & English inside the Kids Zone.\n• Watch and download cartoon summary videos (Korean or Bilingual voiceover) in the Animation Video tab.\n• Share the Gospel effortlessly with 9:16 vertical YouTube Shorts MP4s and ready-to-copy titles and descriptions.`
         },
         {
-          num: 4,
-          headingKo: "4. 🙏 글로벌 기도 정원 & 🌟 은혜의 간증 나눔",
-          headingEn: "4. Global Prayer Wall & Grace Testimonies",
+          num: 5,
+          headingKo: "5. 🙏 글로벌 기도 정원 & 🌟 은혜의 간증 나눔",
+          headingEn: "5. Global Prayer Wall & Grace Testimonies",
           titleKo: `• [기도 정원]에서 8개국 열방의 기도제목을 언어 장벽 없이 자동 번역으로 읽고 [아멘 🙏]으로 함께 중보할 수 있습니다.\n• [은혜의 간증]에 현장에서 누린 복음 응답과 감사를 나누며 전 세계 지체들을 세워주세요.\n• 상단 언어 선택 버튼(🇰🇷/🇺🇸/🇨🇳/🇫🇷/🇹🇭/🇮🇩/🇲🇲/🇪🇬)으로 모든 민족이 자기 모국어로 플랫폼을 활용할 수 있습니다!`,
           titleEn: `• Read prayer requests from 8 nations with automatic translation on the Global Prayer Wall and click [Amen 🙏] to intercede together.\n• Share your field responses and thanksgiving testimonies on the Grace Feed to encourage disciples worldwide.\n• Switch languages anytime at the top bar so every nation can use the platform in their own language!`
         }
@@ -5213,7 +5220,7 @@ function renderPptSlide(index) {
     const pt = data.points[index - 1] || data.points[0];
     slideContent.innerHTML = `
       <div class="ppt-slide-header" style="margin-bottom: 0.9rem;">
-        <div class="ppt-slide-step-badge">STEP 2 : PLATFORM USAGE GUIDE — PART 0${pt.num} / 04</div>
+        <div class="ppt-slide-step-badge">STEP 2 : PLATFORM USAGE GUIDE — PART 0${pt.num} / 05</div>
         <h2 class="ppt-slide-main-title" style="font-size: 1.8rem;">💻 ${escapeHtml(pt.headingKo)} (${escapeHtml(pt.headingEn)})</h2>
       </div>
       <div class="ppt-scripture-grid" style="flex: 1; gap: 1.2rem; min-height: 0;">
@@ -6022,29 +6029,36 @@ function openWordPdfModal(customSermon) {
       points: [
         {
           num: 1,
-          headingKo: "1. 🎶 찬양 한·영 자막 플레이어 & 무료 다운로드",
-          headingEn: "1. Bilingual Worship Player & Free Downloads",
+          headingKo: "1. ✉️ 성경이 말하는 근원을 찾아서 (/roots/ 제자사역 시리즈)",
+          headingEn: "1. Finding the Biblical Roots (Discipleship Letters & Videos)",
+          titleKo: `• 메인 화면 상단 배너 [성경이 말하는 근원을 찾아서]에서 바로 열 수 있는 제자사역 전용 페이지입니다.\n• #01 원래의 나 · #02 원죄(절대절망) · #03 원시복음(여인의 후손과 가죽옷)의 한국어·영어 한 장의 편지(Letter)와 묵상 영상을 한눈에 볼 수 있습니다.\n• 카카오톡·메신저로 링크나 편지 이미지를 바로 공유하여 전도·양육과 개인 묵상에 폭넓게 활용하세요!`,
+          titleEn: `• Open [Finding the Biblical Roots (/roots/)] right from the Home banner—a dedicated discipleship series.\n• Read one-page Korean & English letters and watch devotion videos for #01 Original Me, #02 Original Sin, and #03 The Original Gospel.\n• Easily share the link or letter cards via KakaoTalk and messaging apps for personal devotion and evangelism!`
+        },
+        {
+          num: 2,
+          headingKo: "2. 🎶 찬양 한·영 자막 플레이어 & 무료 다운로드",
+          headingEn: "2. Bilingual Worship Player & Free Downloads",
           titleKo: `• 메인 홈 1단계 또는 [찬양 라운지]에서 이번 달 지정 찬양(빛 되신 주 / Here I Am to Worship)을 바로 재생할 수 있습니다.\n• [🖥️ 줌 전체화면 (F)]을 누르면 줌(Zoom) 화면공유에 최적화된 한·영 1:1 자막으로 전 세계 성도들이 함께 찬양할 수 있습니다.\n• [📥 한·영 자막 MP4 다운로드] 및 [🎵 MP3 음원 다운로드] 버튼으로 누구나 개인·가정·교회 예배에 무료로 활용할 수 있습니다.`,
           titleEn: `• Play this month's official praise song (Here I Am to Worship) right from Step 1 or the Worship Lounge.\n• Click [Zoom Fullscreen (F)] to sing together across nations with synchronized 1:1 Korean & English subtitles.\n• Anyone can freely download the hardsubbed Bilingual MP4 video and MP3 audio for personal, family, or church worship.`
         },
         {
-          num: 2,
-          headingKo: "2. 📖 말씀 아카이브 & 🕊️ 공동 기도문 가로 슬라이드",
-          headingEn: "2. Sermon Archive & Horizontal Joint Prayer Slides",
+          num: 3,
+          headingKo: "3. 📖 말씀 아카이브 & 🕊️ 공동 기도문 가로 슬라이드",
+          headingEn: "3. Sermon Archive & Horizontal Joint Prayer Slides",
           titleKo: `• [말씀 아카이브]에 1번 원래인간, 2번 원죄(절대절망에 빠진 나), 3번 원시복음(여인의 후손) 말씀과 줌 PPT 슬라이드·PPTX·A4 PDF가 모두 정리되어 있습니다.\n• [공동 기도문]에서 4대 중보기도(메시지·나·모든 민족·후대)를 가로 3단 한눈에 보기 슬라이드, 줌 전체화면, PDF 보기로 바로 활용할 수 있습니다.\n• 개인·부부·가족·다민족 기도모임에서 언제든 펼쳐서 함께 기도하세요.`,
           titleEn: `• Visit the Sermon Archive anytime for Messages 1–3 (Original Blessing, Original Sin, The Original Gospel) with Zoom PPT slides, PPTX, and A4 PDFs.\n• Open the Joint Prayer Guide for the 4-Pillar Intercessory Prayers in horizontal 3-column at-a-glance slides, Zoom fullscreen, and printable PDF.\n• Use them freely in personal, family, and multi-ethnic prayer gatherings.`
         },
         {
-          num: 3,
-          headingKo: "3. 🌱 믿음의 후대관 — 복음 동화 · 만화 영상 · 유튜브 쇼츠",
-          headingEn: "3. Next-Gen Kids Zone — Storybook, Cartoons & Shorts",
+          num: 4,
+          headingKo: "4. 🌱 믿음의 후대관 — 복음 동화 · 만화 영상 · 유튜브 쇼츠",
+          headingEn: "4. Next-Gen Kids Zone — Storybook, Cartoons & Shorts",
           titleKo: `• [믿음의 후대관]에서 창세기 1~3장 7단계 복음 동화책과 캐릭터별 입체 낭독극을 한·영 음성으로 들을 수 있습니다.\n• [🎬 애니메이션 영상] 탭에서 1~3편 말씀 요약 만화와 7장 완본 영상을 한국어/한·영 성우 버전으로 시청·다운로드할 수 있습니다.\n• 9:16 세로형 [유튜브 쇼츠(Shorts)] 전용 파일과 제목·설명 복사 키트로 자녀·주일학교·SNS에 복음을 쉽게 전할 수 있습니다.`,
           titleEn: `• Enjoy the 7-chapter Genesis 1–3 Gospel Storybook and multi-voice role-play drama in Korean & English inside the Kids Zone.\n• Watch and download cartoon summary videos (Korean or Bilingual voiceover) in the Animation Video tab.\n• Share the Gospel effortlessly with 9:16 vertical YouTube Shorts MP4s and ready-to-copy titles and descriptions.`
         },
         {
-          num: 4,
-          headingKo: "4. 🙏 글로벌 기도 정원 & 🌟 은혜의 간증 나눔",
-          headingEn: "4. Global Prayer Wall & Grace Testimonies",
+          num: 5,
+          headingKo: "5. 🙏 글로벌 기도 정원 & 🌟 은혜의 간증 나눔",
+          headingEn: "5. Global Prayer Wall & Grace Testimonies",
           titleKo: `• [기도 정원]에서 8개국 열방의 기도제목을 언어 장벽 없이 자동 번역으로 읽고 [아멘 🙏]으로 함께 중보할 수 있습니다.\n• [은혜의 간증]에 현장에서 누린 복음 응답과 감사를 나누며 전 세계 지체들을 세워주세요.\n• 상단 언어 선택 버튼(🇰🇷/🇺🇸/🇨🇳/🇫🇷/🇹🇭/🇮🇩/🇲🇲/🇪🇬)으로 모든 민족이 자기 모국어로 플랫폼을 활용할 수 있습니다!`,
           titleEn: `• Read prayer requests from 8 nations with automatic translation on the Global Prayer Wall and click [Amen 🙏] to intercede together.\n• Share your field responses and thanksgiving testimonies on the Grace Feed to encourage disciples worldwide.\n• Switch languages anytime at the top bar so every nation can use the platform in their own language!`
         }
