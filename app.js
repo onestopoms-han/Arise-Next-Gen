@@ -2134,7 +2134,7 @@ In our current state, we fail to exercise dominion—whether over our nation, pe
 ];
 
 // Always sync newly added nations & routine content & meeting settings (Force Mobile Cache Sync)
-const DATA_VERSION = 'v20261225_v85_jan2027_platform_guide_with_roots';
+const DATA_VERSION = 'v20261225_v86_praise_here_i_am_large_en_sub';
 
 
 if (localStorage.getItem('prayer_hub_data_ver') !== DATA_VERSION) {
@@ -3691,7 +3691,7 @@ function renderRoutineDisplay() {
     const detailSongLinkArea = document.getElementById('detailSongLinkArea');
     const btnPlayMeetingSongStudio = document.getElementById('btnPlayMeetingSongStudio');
 
-    const songTitleText = data.step1?.songTitle || '목마른 사슴 (As the Deer)';
+    const songTitleText = data.step1?.songTitle || '빛 되신 주 (Here I Am to Worship)';
     if (routineSub1) routineSub1.textContent = songTitleText;
     if (detailSongTitle) detailSongTitle.textContent = songTitleText;
     if (btnPlayMeetingSongStudio) {

@@ -3023,12 +3023,13 @@ body {
 }
 
 .sub-line-kr {
-  font-size: 1.32rem;
-  font-weight: 700;
+  font-size: 1.85rem;
+  font-weight: 800;
+  font-style: normal;
   color: #ffffff;
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
-  margin-bottom: 0.35rem;
-  line-height: 1.35;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.95);
+  margin-top: 0.3rem;
+  line-height: 1.32;
   text-align: center;
   letter-spacing: -0.01em;
   max-width: 96%;
@@ -3036,11 +3037,12 @@ body {
 }
 
 .sub-line-en {
-  font-size: 1.32rem;
-  font-weight: 700;
-  color: #38bdf8;
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
-  line-height: 1.35;
+  font-size: 1.85rem;
+  font-weight: 800;
+  font-style: normal;
+  color: #fde047;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.95);
+  line-height: 1.32;
   text-align: center;
   letter-spacing: 0.01em;
   max-width: 96%;
@@ -3049,14 +3051,18 @@ body {
 
 @media (max-width: 768px) {
   .studio-live-subtitle {
-    padding: 0.5rem 0.8rem 0.6rem;
+    padding: 0.65rem 0.9rem 0.75rem;
   }
   .sub-line-kr {
-    font-size: 1.05rem;
-    margin-bottom: 0.2rem;
+    font-size: 1.32rem;
+    font-weight: 800;
+    font-style: normal;
+    margin-top: 0.2rem;
   }
   .sub-line-en {
-    font-size: 1.05rem;
+    font-size: 1.32rem;
+    font-weight: 800;
+    font-style: normal;
   }
 }
 
@@ -3100,17 +3106,21 @@ body {
 
 .studio-stage-area:fullscreen .sub-line-kr,
 .studio-stage-area.zoom-fullscreen .sub-line-kr {
-  font-size: 1.75rem;
+  font-size: 2.65rem;
   font-weight: 800;
+  font-style: normal;
   color: #ffffff;
-  margin-bottom: 0.45rem;
+  margin-top: 0.45rem;
+  line-height: 1.3;
 }
 
 .studio-stage-area:fullscreen .sub-line-en,
 .studio-stage-area.zoom-fullscreen .sub-line-en {
-  font-size: 1.75rem;
+  font-size: 2.65rem;
   font-weight: 800;
-  color: #38bdf8;
+  font-style: normal;
+  color: #fde047;
+  line-height: 1.3;
 }
 
 /* Subtitle Mode Toggle in Toolbar */
@@ -3335,15 +3345,17 @@ body {
 }
 
 .lyric-kr-text {
-  font-size: 0.95rem;
-  font-weight: 600;
+  font-size: 1.12rem;
+  font-weight: 700;
+  font-style: normal;
   color: #f8fafc;
 }
 
 .lyric-en-text {
-  font-size: 0.95rem;
-  font-weight: 600;
-  color: #38bdf8;
+  font-size: 1.12rem;
+  font-weight: 700;
+  font-style: normal;
+  color: #fde047;
 }
 
 .lyric-play-btn {

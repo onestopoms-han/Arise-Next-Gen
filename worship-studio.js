@@ -12,7 +12,7 @@ const PRESET_PRAISE_SONGS = [
     "artist": "어노인팅 (Anointing) / Tim Hughes • 1월 지정 찬양 (악보&가사)",
     "category": "global",
     "videoUrl": "assets/here_i_am_to_worship.mp4",
-    "downloadVideoUrl": "assets/here_i_am_to_worship_bilingual.mp4",
+    "downloadVideoUrl": "assets/here_i_am_to_worship_bilingual.mp4?v=20261225_large_en",
     "audioUrl": "assets/here_i_am_to_worship.mp3",
     "srtUrl": "assets/here_i_am_to_worship.srt",
     "videoId": "vKE5c_WqAqg",
@@ -1671,7 +1671,7 @@ function setCurrentMeetingSong(songId) {
 
 function openCurrentMeetingPraiseStudio() {
   const pool = (worshipStudioState.allSongs && worshipStudioState.allSongs.length > 0) ? worshipStudioState.allSongs : PRESET_PRAISE_SONGS;
-  let targetId = 'as-the-deer';
+  let targetId = 'here-i-am-to-worship';
 
   if (typeof routineContent !== 'undefined' && routineContent.step1) {
     const s1 = routineContent.step1;
@@ -1697,6 +1697,10 @@ function openCurrentMeetingPraiseStudio() {
       const clean = norm(s1.songTitle);
       
       // Known keywords check
+      if (clean.includes('빛되신주') || clean.includes('hereiamtoworship')) {
+        openWorshipStudio('here-i-am-to-worship', true);
+        return;
+      }
       if (clean.includes('목마른사슴') || clean.includes('asthedeer')) {
         openWorshipStudio('as-the-deer', true);
         return;
